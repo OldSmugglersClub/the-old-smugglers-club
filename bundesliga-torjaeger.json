@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 54,
+  "datenVersion": 55,
   "aktualisiert": "2026-11-28",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -19,15 +19,15 @@
       "tore": 7
     },
     {
+      "name": "P. Tietz",
+      "tore": 7
+    },
+    {
       "name": "M. Olise",
       "tore": 6
     },
     {
       "name": "Younes Ebnoutalib",
-      "tore": 6
-    },
-    {
-      "name": "P. Tietz",
       "tore": 6
     },
     {
@@ -40,6 +40,10 @@
     },
     {
       "name": "A. Nusa",
+      "tore": 5
+    },
+    {
+      "name": "S. El Mala",
       "tore": 5
     },
     {
@@ -63,6 +67,10 @@
       "tore": 5
     },
     {
+      "name": "S. Marino",
+      "tore": 5
+    },
+    {
       "name": "Luis Díaz",
       "tore": 4
     },
@@ -83,15 +91,15 @@
       "tore": 4
     },
     {
+      "name": "A. Caci",
+      "tore": 4
+    },
+    {
       "name": "D. Upamecano",
       "tore": 3
     },
     {
       "name": "R. Baku",
-      "tore": 3
-    },
-    {
-      "name": "S. El Mala",
       "tore": 3
     },
     {
@@ -119,11 +127,15 @@
       "tore": 3
     },
     {
+      "name": "S. Tigges",
+      "tore": 3
+    },
+    {
       "name": "M. Muheim",
       "tore": 3
     },
     {
-      "name": "A. Caci",
+      "name": "M. Bülter",
       "tore": 3
     },
     {
@@ -143,11 +155,11 @@
       "tore": 2
     },
     {
-      "name": "A. Daghim",
+      "name": "Thijs Dallinga",
       "tore": 2
     },
     {
-      "name": "Thijs Dallinga",
+      "name": "A. Daghim",
       "tore": 2
     },
     {
@@ -155,19 +167,19 @@
       "tore": 2
     },
     {
-      "name": "Cole Campbell",
-      "tore": 2
-    },
-    {
       "name": "C. Kofane",
       "tore": 2
     },
     {
-      "name": "Rodrigo Ribeiro",
+      "name": "Cole Campbell",
       "tore": 2
     },
     {
       "name": "A. Kade",
+      "tore": 2
+    },
+    {
+      "name": "Rodrigo Ribeiro",
       "tore": 2
     },
     {
@@ -183,11 +195,11 @@
       "tore": 2
     },
     {
-      "name": "H. Bolin",
+      "name": "F. Keidel",
       "tore": 2
     },
     {
-      "name": "F. Keidel",
+      "name": "H. Bolin",
       "tore": 2
     },
     {
@@ -204,6 +216,10 @@
     },
     {
       "name": "F. Rieder",
+      "tore": 2
+    },
+    {
+      "name": "A. Aouchiche",
       "tore": 2
     },
     {
@@ -244,14 +260,6 @@
     },
     {
       "name": "M. Beier",
-      "tore": 2
-    },
-    {
-      "name": "S. Tigges",
-      "tore": 2
-    },
-    {
-      "name": "S. Marino",
       "tore": 2
     },
     {
@@ -299,6 +307,10 @@
       "tore": 2
     },
     {
+      "name": "M. Aebischer",
+      "tore": 2
+    },
+    {
       "name": "J. Njinmah",
       "tore": 2
     },
@@ -307,11 +319,11 @@
       "tore": 2
     },
     {
-      "name": "Emmanuel Latte Lath",
+      "name": "L. Querfeld",
       "tore": 1
     },
     {
-      "name": "L. Querfeld",
+      "name": "Emmanuel Latte Lath",
       "tore": 1
     },
     {
@@ -359,15 +371,11 @@
       "tore": 1
     },
     {
-      "name": "M. Wöber",
-      "tore": 1
-    },
-    {
-      "name": "A. Aouchiche",
-      "tore": 1
-    },
-    {
       "name": "R. Gosens",
+      "tore": 1
+    },
+    {
+      "name": "M. Wöber",
       "tore": 1
     },
     {
@@ -387,11 +395,11 @@
       "tore": 1
     },
     {
-      "name": "Danny da Costa",
+      "name": "Isac Lidberg",
       "tore": 1
     },
     {
-      "name": "Isac Lidberg",
+      "name": "Danny da Costa",
       "tore": 1
     },
     {
@@ -399,11 +407,11 @@
       "tore": 1
     },
     {
-      "name": "N. Capaldo",
+      "name": "R. Ache",
       "tore": 1
     },
     {
-      "name": "R. Ache",
+      "name": "N. Capaldo",
       "tore": 1
     },
     {
@@ -587,10 +595,6 @@
       "tore": 1
     },
     {
-      "name": "M. Aebischer",
-      "tore": 1
-    },
-    {
       "name": "J. Bah",
       "tore": 1
     },
@@ -600,6 +604,18 @@
     },
     {
       "name": "K. Diks",
+      "tore": 1
+    },
+    {
+      "name": "Jano ter Horst",
+      "tore": 1
+    },
+    {
+      "name": "D. Zeitler",
+      "tore": 1
+    },
+    {
+      "name": "G. Vidovic",
       "tore": 1
     }
   ]
