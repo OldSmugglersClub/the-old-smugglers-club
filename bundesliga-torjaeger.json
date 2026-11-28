@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 55,
+  "datenVersion": 56,
   "aktualisiert": "2026-11-28",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -15,6 +15,10 @@
       "tore": 9
     },
     {
+      "name": "Younes Ebnoutalib",
+      "tore": 7
+    },
+    {
       "name": "M. Gregoritsch",
       "tore": 7
     },
@@ -24,10 +28,6 @@
     },
     {
       "name": "M. Olise",
-      "tore": 6
-    },
-    {
-      "name": "Younes Ebnoutalib",
       "tore": 6
     },
     {
@@ -187,6 +187,10 @@
       "tore": 2
     },
     {
+      "name": "G. Prömel",
+      "tore": 2
+    },
+    {
       "name": "T. Lemperle",
       "tore": 2
     },
@@ -343,10 +347,6 @@
       "tore": 1
     },
     {
-      "name": "G. Prömel",
-      "tore": 1
-    },
-    {
       "name": "L. Avdullahu",
       "tore": 1
     },
@@ -371,11 +371,11 @@
       "tore": 1
     },
     {
-      "name": "R. Gosens",
+      "name": "M. Wöber",
       "tore": 1
     },
     {
-      "name": "M. Wöber",
+      "name": "R. Gosens",
       "tore": 1
     },
     {
@@ -407,11 +407,11 @@
       "tore": 1
     },
     {
-      "name": "R. Ache",
+      "name": "N. Capaldo",
       "tore": 1
     },
     {
-      "name": "N. Capaldo",
+      "name": "R. Ache",
       "tore": 1
     },
     {
@@ -607,6 +607,10 @@
       "tore": 1
     },
     {
+      "name": "Felix Götze",
+      "tore": 1
+    },
+    {
       "name": "Jano ter Horst",
       "tore": 1
     },
@@ -616,6 +620,14 @@
     },
     {
       "name": "G. Vidovic",
+      "tore": 1
+    },
+    {
+      "name": "L. Jaquez",
+      "tore": 1
+    },
+    {
+      "name": "A. Knauff",
       "tore": 1
     }
   ]
