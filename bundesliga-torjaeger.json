@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 56,
-  "aktualisiert": "2026-11-28",
+  "datenVersion": 57,
+  "aktualisiert": "2026-11-29",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -12,7 +12,7 @@
     },
     {
       "name": "P. Schick",
-      "tore": 9
+      "tore": 10
     },
     {
       "name": "Younes Ebnoutalib",
@@ -31,7 +31,19 @@
       "tore": 6
     },
     {
+      "name": "I. Matanovic",
+      "tore": 6
+    },
+    {
       "name": "J. Burkardt",
+      "tore": 6
+    },
+    {
+      "name": "F. Nmecha",
+      "tore": 6
+    },
+    {
+      "name": "C. Nkunku",
       "tore": 6
     },
     {
@@ -51,19 +63,7 @@
       "tore": 5
     },
     {
-      "name": "I. Matanovic",
-      "tore": 5
-    },
-    {
       "name": "E. Demirovic",
-      "tore": 5
-    },
-    {
-      "name": "F. Nmecha",
-      "tore": 5
-    },
-    {
-      "name": "C. Nkunku",
       "tore": 5
     },
     {
@@ -75,15 +75,19 @@
       "tore": 4
     },
     {
-      "name": "J. Scally",
-      "tore": 4
-    },
-    {
       "name": "M. Krattenmacher",
       "tore": 4
     },
     {
+      "name": "J. Scally",
+      "tore": 4
+    },
+    {
       "name": "E. Dinkçi",
+      "tore": 4
+    },
+    {
+      "name": "M. Eggestein",
       "tore": 4
     },
     {
@@ -111,15 +115,19 @@
       "tore": 3
     },
     {
+      "name": "E. Fernández",
+      "tore": 3
+    },
+    {
       "name": "Ibrahim Maza",
       "tore": 3
     },
     {
-      "name": "M. Eggestein",
+      "name": "R. Fellhauer",
       "tore": 3
     },
     {
-      "name": "R. Fellhauer",
+      "name": "F. Rieder",
       "tore": 3
     },
     {
@@ -132,6 +140,10 @@
     },
     {
       "name": "M. Muheim",
+      "tore": 3
+    },
+    {
+      "name": "C. Baumgartner",
       "tore": 3
     },
     {
@@ -183,19 +195,15 @@
       "tore": 2
     },
     {
-      "name": "B. El Khannouss",
-      "tore": 2
-    },
-    {
       "name": "G. Prömel",
       "tore": 2
     },
     {
-      "name": "T. Lemperle",
+      "name": "B. El Khannouss",
       "tore": 2
     },
     {
-      "name": "E. Fernández",
+      "name": "T. Lemperle",
       "tore": 2
     },
     {
@@ -216,10 +224,6 @@
     },
     {
       "name": "R. Königsdörffer",
-      "tore": 2
-    },
-    {
-      "name": "F. Rieder",
       "tore": 2
     },
     {
@@ -299,10 +303,6 @@
       "tore": 2
     },
     {
-      "name": "C. Baumgartner",
-      "tore": 2
-    },
-    {
       "name": "J. Haberer",
       "tore": 2
     },
@@ -312,6 +312,10 @@
     },
     {
       "name": "M. Aebischer",
+      "tore": 2
+    },
+    {
+      "name": "J. Bah",
       "tore": 2
     },
     {
@@ -371,11 +375,11 @@
       "tore": 1
     },
     {
-      "name": "M. Wöber",
+      "name": "R. Gosens",
       "tore": 1
     },
     {
-      "name": "R. Gosens",
+      "name": "M. Wöber",
       "tore": 1
     },
     {
@@ -395,7 +399,7 @@
       "tore": 1
     },
     {
-      "name": "Isac Lidberg",
+      "name": "E. Martel",
       "tore": 1
     },
     {
@@ -403,15 +407,15 @@
       "tore": 1
     },
     {
-      "name": "E. Martel",
-      "tore": 1
-    },
-    {
-      "name": "N. Capaldo",
+      "name": "Isac Lidberg",
       "tore": 1
     },
     {
       "name": "R. Ache",
+      "tore": 1
+    },
+    {
+      "name": "N. Capaldo",
       "tore": 1
     },
     {
@@ -439,11 +443,11 @@
       "tore": 1
     },
     {
-      "name": "M. Diaby",
+      "name": "R. Andrich",
       "tore": 1
     },
     {
-      "name": "R. Andrich",
+      "name": "M. Diaby",
       "tore": 1
     },
     {
@@ -579,11 +583,11 @@
       "tore": 1
     },
     {
-      "name": "F. Asllani",
+      "name": "J. Adamu",
       "tore": 1
     },
     {
-      "name": "J. Adamu",
+      "name": "F. Asllani",
       "tore": 1
     },
     {
@@ -592,10 +596,6 @@
     },
     {
       "name": "B. Gruda",
-      "tore": 1
-    },
-    {
-      "name": "J. Bah",
       "tore": 1
     },
     {
@@ -628,6 +628,14 @@
     },
     {
       "name": "A. Knauff",
+      "tore": 1
+    },
+    {
+      "name": "Y. Keitel",
+      "tore": 1
+    },
+    {
+      "name": "M. Wolf",
       "tore": 1
     }
   ]

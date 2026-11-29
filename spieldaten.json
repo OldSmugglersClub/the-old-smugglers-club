@@ -5408,12 +5408,12 @@
           "datumAnzeige": "29.11.2026",
           "anstoss": "19:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 2,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-09-10",
+          "quelleStand": "2026-11-29",
           "heimTeamId": "dortmund",
           "auswaertsTeamId": "leverkusen"
         },
@@ -5478,12 +5478,12 @@
           "datumAnzeige": "29.11.2026",
           "anstoss": "17:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 0,
+          "auswaertstore": 4,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-09-10",
+          "quelleStand": "2026-11-29",
           "heimTeamId": "hoffenheim",
           "auswaertsTeamId": "augsburg"
         },
@@ -5501,12 +5501,12 @@
           "datumAnzeige": "29.11.2026",
           "anstoss": "15:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 2,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-09-10",
+          "quelleStand": "2026-11-29",
           "heimTeamId": "freiburg",
           "auswaertsTeamId": "rb-leipzig"
         },
@@ -16507,6 +16507,6 @@
       ]
     }
   ],
-  "datenVersion": 112,
-  "aktualisiert": "2026-11-28"
+  "datenVersion": 113,
+  "aktualisiert": "2026-11-29"
 }
