@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "auftrag": "TOSMC-KO-Termine",
+  "wettbewerb": "dfb-pokal",
+  "wettbewerbAnzeige": "DFB-Pokal",
+  "saison": "2026/2027",
+  "runde": "Achtelfinale",
+  "tippspieltagNummer": 33,
+  "quelle": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
+  "quelleStand": "2026-11-04",
+  "spiele": [
+    {
+      "id": "dfb-2026-27-af-01",
+      "datum": "2026-12-01",
+      "anstoss": "18:00",
+      "heimTeamId": "stuttgart",
+      "auswaertsTeamId": "dynamo-dresden"
+    },
+    {
+      "id": "dfb-2026-27-af-02",
+      "datum": "2026-12-01",
+      "anstoss": "18:00",
+      "heimTeamId": "holstein-kiel",
+      "auswaertsTeamId": "koeln"
+    },
+    {
+      "id": "dfb-2026-27-af-03",
+      "datum": "2026-12-01",
+      "anstoss": "20:45",
+      "heimTeamId": "moenchengladbach",
+      "auswaertsTeamId": "darmstadt-98"
+    },
+    {
+      "id": "dfb-2026-27-af-04",
+      "datum": "2026-12-01",
+      "anstoss": "20:45",
+      "heimTeamId": "bayern-muenchen",
+      "auswaertsTeamId": "hertha-bsc"
+    },
+    {
+      "id": "dfb-2026-27-af-05",
+      "datum": "2026-12-02",
+      "anstoss": "18:00",
+      "heimTeamId": "kaiserslautern",
+      "auswaertsTeamId": "freiburg"
+    },
+    {
+      "id": "dfb-2026-27-af-06",
+      "datum": "2026-12-02",
+      "anstoss": "18:00",
+      "heimTeamId": "leverkusen",
+      "auswaertsTeamId": "rb-leipzig"
+    },
+    {
+      "id": "dfb-2026-27-af-07",
+      "datum": "2026-12-02",
+      "anstoss": "20:45",
+      "heimTeamId": "bochum",
+      "auswaertsTeamId": "augsburg"
+    },
+    {
+      "id": "dfb-2026-27-af-08",
+      "datum": "2026-12-02",
+      "anstoss": "20:45",
+      "heimTeamId": "frankfurt",
+      "auswaertsTeamId": "dortmund"
+    }
+  ]
+}

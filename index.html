@@ -8623,6 +8623,13 @@
         return matchday ? `Bundesliga ${matchday}` : "Bundesliga";
       }
 
+      // KO38: Ausgeloste K.-o.-Runden in Terminliste UND Schmugglerrat
+      // eindeutig ihrem Wettbewerb zuordnen. Keine Struktur-/Designaenderung.
+      const koName = {"dfb-pokal":"DFB-Pokal", "champions-league":"Champions League", "europa-league":"Europa League"}[type];
+      if (koName && /^(?:playoffs?|achtelfinale|viertelfinale|halbfinale|finale)\b/i.test(name)) {
+        return `${koName} · ${name}`;
+      }
+
       return name || event?.wettbewerbAnzeige || event?.wettbewerb || fallback;
     }
 

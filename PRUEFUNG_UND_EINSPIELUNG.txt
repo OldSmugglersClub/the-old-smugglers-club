@@ -1,0 +1,35 @@
+TOSMC KO38 – separater LIVE-Einspielstand | Release 4.9.38 | 30.11.2026
+
+FREIGABEGRUNDLAGE:
+- Nutzer hat TEST2v2 KO38 4.9.38 ausdrücklich visuell/funktional bestätigt.
+- LIVE main vor Erstellung: ccb6d259de37c909c8f88f55c3c3aeb643881d33.
+- LIVE index.html Ausgangs-Git-Blob: 0272219ae5a1da0e3e06c0fd62e5dcf3a74cb81c.
+- LIVE spieldaten.json Ausgangs-Git-Blob: c703c6096c8e19d1fe701f0c4c2f73b81fe1194e.
+- LIVE VERSION.txt Ausgangs-Git-Blob: 20c5c37656147fd6b00633c668ae504a8d5b75fb (4.9.15).
+- LIVE Zielversion: 4.9.38 (gleicher Funktions-Release wie TEST2v2, bewusst versionsübergreifender Sprung).
+- LIVE Datenversion: 114 -> 115.
+
+INS LIVE REPOSITORY ÜBERNEHMEN (5 Dateien):
+1) index.html (nur KO-Rundenbeschriftung für beide Terminkacheln)
+2) spieldaten.json (8 DFB-Achtelfinalspiele; bisherige 500 Spiele unverändert)
+3) VERSION.txt (4.9.38)
+4) scripts/ko-runden-import.mjs (manueller Import künftiger, offiziell bestätigter Auslosungen)
+5) datenimport/dfb-pokal-2026-27-achtelfinale.json (Quellenmanifest)
+
+NICHT INS REPOSITORY:
+- SHA256SUMS und diese Prüfanleitung.
+
+PRÜFUNGEN:
+- Git-Blob-Vergleich mit LIVE-Quelle: 3/3 bestanden.
+- TEST2v2-Änderung in index.html exakt reproduziert.
+- Fachlicher JSON-Zielbestand zum bestätigten TEST2v2 äquivalent; 9 LIVE-Admin-Zeitstempel bewusst erhalten.
+- Alle 500 vorhandenen Spiele unverändert; +8 neue bestätigte Spiele.
+- Keine Tipps, Punkte, Abschlussdaten oder Wettbewerbshistorie verändert.
+- JS-Importskript und 4 Inline-Skripte: node --check bestanden.
+- ZIP-CRC/SHA256SUMS dokumentiert und verifiziert.
+
+BEDINGUNG:
+- Vor Einspielung prüfen, dass LIVE index.html, spieldaten.json, VERSION.txt weiterhin den genannten Git-Blobs entsprechen.
+- Commit/Push nur durch Nutzer via GitHub Desktop. Nach Deploy LIVE Sicht-/Funktionsprüfung bestätigen.
+- Keine autonomen GitHub-Änderungen; keine Workflows angefasst.
+- Die nächsten KO-Runden werden nur mit neuer offizieller Auslosung und eigener Versionsnummer importiert.
