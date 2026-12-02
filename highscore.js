@@ -13,6 +13,8 @@ window.OSCHighscoreGoToPage=function(requested){
 };
 const $=id=>document.getElementById(id);
 function firstNonEmptyArray(...values){for(const value of values){if(Array.isArray(value)&&value.length)return value;}for(const value of values){if(Array.isArray(value))return value;}return [];}function normalizeLegacy(d){d=d||{};const overall=d.overall||{};d.overall={individual:firstNonEmptyArray(overall.individual,d.individual?.overall),team:firstNonEmptyArray(overall.team,d.gesamt?.team,d.teams?.overall,d.teamOverall),bonus:firstNonEmptyArray(overall.bonus,d.individual?.bonus)};d.competitions=d.competitions||d.wettbewerbe||{};return d;}
+// TEAM40 LIVE: Kicktipp-Tipperexport 02.12.2026 bestaetigt Majus als New Smugglers Team.
+const team40VerifiedMissingMemberships=Object.freeze({'dfb-pokal':Object.freeze({'majus':'New Smugglers Team'})});
 // Team-Gesamtwertung: historische Ranglistenteilnehmer einschliesslich inzwischen inaktiver Mitglieder zuordnen.
 // Nur die Team-Gesamtansicht liest die jeweils aktuelle Teilnehmerzuordnung nach.
 // Keine Speicherung von kumulierten Werten in der Spieltags-Teamwertung.
@@ -26,12 +28,13 @@ function computeEventTeamOverall(db,highscore){
  }}
  const result={};
  for(const [key,competition] of Object.entries(highscore.competitions||{})){
+  const verifiedMissing=team40VerifiedMissingMemberships[key]||{};
   const standings=competition?.overall;
   if(!Array.isArray(standings)||standings.length===0){result[key]=[];continue;}
   const totals=new Map([['New Smugglers Team',{name:'New Smugglers Team',memberCount:0,pointsSum:0}],['Old Smugglers Team',{name:'Old Smugglers Team',memberCount:0,pointsSum:0}]]);
   const seen=new Set();let invalid=false;
   for(const row of standings){
-   const id=row?.participantId,team=memberById.get(id),points=row?.totalPoints;
+   const id=row?.participantId,team=memberById.get(id)||verifiedMissing[id],points=row?.totalPoints;
    if(!id||seen.has(id)||!team||typeof points!=='number'||!Number.isFinite(points)){invalid=true;break;}
    seen.add(id);const t=totals.get(team);t.memberCount++;t.pointsSum+=points;
   }
