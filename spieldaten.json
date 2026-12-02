@@ -16601,9 +16601,9 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-02T04:23:49.095Z",
+            "stand": "2026-12-02T23:20:31.464Z",
             "abgegeben": 62,
-            "nichtAbgegeben": 20,
+            "nichtAbgegeben": 21,
             "verborgen": 0,
             "tendenzen": {
               "1": {
@@ -16620,7 +16620,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-02T04:23:49.095Z"
+          "aktualisiertAm": "2026-12-02T23:20:31.464Z"
         },
         {
           "id": "dfb-2026-27-af-02",
@@ -16647,9 +16647,9 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-02T04:23:49.095Z",
+            "stand": "2026-12-02T23:20:31.464Z",
             "abgegeben": 62,
-            "nichtAbgegeben": 20,
+            "nichtAbgegeben": 21,
             "verborgen": 0,
             "tendenzen": {
               "1": {
@@ -16666,7 +16666,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-02T04:23:49.095Z"
+          "aktualisiertAm": "2026-12-02T23:20:31.464Z"
         },
         {
           "id": "dfb-2026-27-af-03",
@@ -16693,9 +16693,9 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-02T04:23:49.095Z",
+            "stand": "2026-12-02T23:20:31.464Z",
             "abgegeben": 64,
-            "nichtAbgegeben": 18,
+            "nichtAbgegeben": 19,
             "verborgen": 0,
             "tendenzen": {
               "1": {
@@ -16712,7 +16712,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-02T04:23:49.095Z"
+          "aktualisiertAm": "2026-12-02T23:20:31.464Z"
         },
         {
           "id": "dfb-2026-27-af-04",
@@ -16739,9 +16739,9 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-02T04:23:49.095Z",
+            "stand": "2026-12-02T23:20:31.464Z",
             "abgegeben": 64,
-            "nichtAbgegeben": 18,
+            "nichtAbgegeben": 19,
             "verborgen": 0,
             "tendenzen": {
               "1": {
@@ -16758,7 +16758,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-02T04:23:49.095Z"
+          "aktualisiertAm": "2026-12-02T23:20:31.464Z"
         },
         {
           "id": "dfb-2026-27-af-05",
@@ -16776,12 +16776,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "kaiserslautern",
           "auswaertsTeamId": "freiburg",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 1,
+          "auswaertstore": 2,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
-          "quelleStand": "2026-11-04"
+          "quelleStand": "2026-11-04",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-02T23:20:31.464Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 19,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 10,
+                "prozent": 15.6
+              },
+              "2": {
+                "anzahl": 51,
+                "prozent": 79.7
+              },
+              "X": {
+                "anzahl": 3,
+                "prozent": 4.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-02T23:20:31.464Z"
         },
         {
           "id": "dfb-2026-27-af-06",
@@ -16799,12 +16822,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "leverkusen",
           "auswaertsTeamId": "rb-leipzig",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 3,
+          "auswaertstore": 3,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
-          "quelleStand": "2026-11-04"
+          "quelleStand": "2026-11-04",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-02T23:20:31.464Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 19,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 32,
+                "prozent": 50
+              },
+              "2": {
+                "anzahl": 13,
+                "prozent": 20.3
+              },
+              "X": {
+                "anzahl": 19,
+                "prozent": 29.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-02T23:20:31.464Z"
         },
         {
           "id": "dfb-2026-27-af-07",
@@ -16822,12 +16868,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "bochum",
           "auswaertsTeamId": "augsburg",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 1,
+          "auswaertstore": 2,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
-          "quelleStand": "2026-11-04"
+          "quelleStand": "2026-11-04",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-02T23:20:31.464Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 19,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 17,
+                "prozent": 26.6
+              },
+              "2": {
+                "anzahl": 35,
+                "prozent": 54.7
+              },
+              "X": {
+                "anzahl": 12,
+                "prozent": 18.8
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-02T23:20:31.464Z"
         },
         {
           "id": "dfb-2026-27-af-08",
@@ -16845,16 +16914,39 @@
           "terminBestaetigt": true,
           "heimTeamId": "frankfurt",
           "auswaertsTeamId": "dortmund",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 5,
+          "auswaertstore": 2,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
-          "quelleStand": "2026-11-04"
+          "quelleStand": "2026-11-04",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-02T23:20:31.464Z",
+            "abgegeben": 65,
+            "nichtAbgegeben": 18,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 18,
+                "prozent": 27.7
+              },
+              "2": {
+                "anzahl": 35,
+                "prozent": 53.8
+              },
+              "X": {
+                "anzahl": 12,
+                "prozent": 18.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-02T23:20:31.464Z"
         }
       ]
     }
   ],
-  "datenVersion": 116,
+  "datenVersion": 117,
   "aktualisiert": "2026-12-02"
 }

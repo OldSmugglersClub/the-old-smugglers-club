@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 34,
-  "aktualisiert": "2026-11-30",
+  "datenVersion": 35,
+  "aktualisiert": "2026-12-02",
   "saison": "2026-27",
   "hinweis": "Kumulative Smugglerwertung. Jeder abgeschlossene Smugglerauftrag zählt als eigener Spieltag; geteilte Spieltagssiege werden anteilig kumuliert. Testpakete simulieren denselben kumulierten Fachstand wie der spätere Produktivexport.",
-  "berechnetAm": "2026-11-30T02:22:18.305Z",
+  "berechnetAm": "2026-12-02T23:20:31.464Z",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
