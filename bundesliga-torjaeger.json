@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 57,
-  "aktualisiert": "2026-11-29",
+  "datenVersion": 58,
+  "aktualisiert": "2026-12-05",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -15,6 +15,10 @@
       "tore": 10
     },
     {
+      "name": "M. Olise",
+      "tore": 7
+    },
+    {
       "name": "Younes Ebnoutalib",
       "tore": 7
     },
@@ -25,10 +29,6 @@
     {
       "name": "P. Tietz",
       "tore": 7
-    },
-    {
-      "name": "M. Olise",
-      "tore": 6
     },
     {
       "name": "I. Matanovic",
@@ -187,11 +187,11 @@
       "tore": 2
     },
     {
-      "name": "A. Kade",
+      "name": "Rodrigo Ribeiro",
       "tore": 2
     },
     {
-      "name": "Rodrigo Ribeiro",
+      "name": "A. Kade",
       "tore": 2
     },
     {
