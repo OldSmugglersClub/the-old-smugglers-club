@@ -1892,3 +1892,31 @@
   .hs-view-tabs--event .hs-team-select-wrap::after{right:6px;font-size:.8rem;z-index:1}
   .hs-view-tabs--event .hs-team-select-wrap:focus-within{outline:2px solid #edbd60;outline-offset:2px}
 }
+
+/* 4.9.40: mobile Einzelwertungen – Namen erhalten die volle Kartenbreite. */
+@media (max-width:760px){
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-tie-grid{
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));
+  }
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-tie-card{
+    grid-template-columns:34px minmax(0,1fr);
+    grid-template-rows:auto auto;
+  }
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-tie-rank{grid-column:1;grid-row:2}
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-tie-name{grid-column:1 / -1;grid-row:1}
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-tie-score{grid-column:2;grid-row:2}
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-rank-grid{
+    width:100%;grid-template-columns:1fr;gap:8px;align-items:stretch;
+  }
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-rank-grid .hs-rank-card{
+    grid-column:1;grid-row:auto;transform:none;min-height:0;
+  }
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-rank-card--place-1{order:-3}
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-rank-card--place-2{order:-2}
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple .hs-rank-card--place-3{order:-1}
+  body:not([data-view="team"]):not([data-view="teamOverall"]) .hs-podium--simple :is(.hs-tie-name,.hs-rank-name){
+    white-space:nowrap;overflow-wrap:normal;word-break:normal;hyphens:none;
+    min-height:0;padding:0;display:block;width:100%;
+    font-size:.82rem;
+  }
+}
