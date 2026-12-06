@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 61,
+  "datenVersion": 62,
   "aktualisiert": "2026-12-06",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -75,6 +75,10 @@
       "tore": 4
     },
     {
+      "name": "S. Guirassy",
+      "tore": 4
+    },
+    {
       "name": "M. Krattenmacher",
       "tore": 4
     },
@@ -115,19 +119,15 @@
       "tore": 3
     },
     {
-      "name": "S. Guirassy",
-      "tore": 3
-    },
-    {
       "name": "Fabio Silva",
       "tore": 3
     },
     {
-      "name": "Ibrahim Maza",
+      "name": "E. Fernández",
       "tore": 3
     },
     {
-      "name": "E. Fernández",
+      "name": "Ibrahim Maza",
       "tore": 3
     },
     {
@@ -315,6 +315,10 @@
       "tore": 2
     },
     {
+      "name": "Francis Onyeka",
+      "tore": 2
+    },
+    {
       "name": "A. Moreira",
       "tore": 2
     },
@@ -332,6 +336,10 @@
     },
     {
       "name": "F. Honorat",
+      "tore": 2
+    },
+    {
+      "name": "Noel Futkeu",
       "tore": 2
     },
     {
@@ -523,10 +531,6 @@
       "tore": 1
     },
     {
-      "name": "Francis Onyeka",
-      "tore": 1
-    },
-    {
       "name": "J. Leweling",
       "tore": 1
     },
@@ -583,11 +587,11 @@
       "tore": 1
     },
     {
-      "name": "J. Adamu",
+      "name": "F. Asllani",
       "tore": 1
     },
     {
-      "name": "F. Asllani",
+      "name": "J. Adamu",
       "tore": 1
     },
     {
