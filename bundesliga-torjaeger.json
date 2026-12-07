@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 62,
-  "aktualisiert": "2026-12-06",
+  "datenVersion": 63,
+  "aktualisiert": "2026-12-07",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -67,6 +67,10 @@
       "tore": 5
     },
     {
+      "name": "M. Krattenmacher",
+      "tore": 5
+    },
+    {
       "name": "S. Marino",
       "tore": 5
     },
@@ -76,10 +80,6 @@
     },
     {
       "name": "S. Guirassy",
-      "tore": 4
-    },
-    {
-      "name": "M. Krattenmacher",
       "tore": 4
     },
     {
@@ -123,11 +123,11 @@
       "tore": 3
     },
     {
-      "name": "E. Fernández",
+      "name": "Ibrahim Maza",
       "tore": 3
     },
     {
-      "name": "Ibrahim Maza",
+      "name": "E. Fernández",
       "tore": 3
     },
     {
@@ -300,6 +300,10 @@
     },
     {
       "name": "E. Banzuzi",
+      "tore": 2
+    },
+    {
+      "name": "Lasse Günther",
       "tore": 2
     },
     {
@@ -503,10 +507,6 @@
       "tore": 1
     },
     {
-      "name": "Lasse Günther",
-      "tore": 1
-    },
-    {
       "name": "A. Maksimovic",
       "tore": 1
     },
@@ -551,11 +551,11 @@
       "tore": 1
     },
     {
-      "name": "A. Grønbæk",
+      "name": "Shafiq Nandja",
       "tore": 1
     },
     {
-      "name": "Shafiq Nandja",
+      "name": "A. Grønbæk",
       "tore": 1
     },
     {
@@ -563,11 +563,11 @@
       "tore": 1
     },
     {
-      "name": "D. Raum",
+      "name": "Uchenna Ogundu",
       "tore": 1
     },
     {
-      "name": "Uchenna Ogundu",
+      "name": "D. Raum",
       "tore": 1
     },
     {
@@ -587,11 +587,11 @@
       "tore": 1
     },
     {
-      "name": "F. Asllani",
+      "name": "J. Adamu",
       "tore": 1
     },
     {
-      "name": "J. Adamu",
+      "name": "F. Asllani",
       "tore": 1
     },
     {
@@ -664,6 +664,14 @@
     },
     {
       "name": "M.Schmetgens",
+      "tore": 1
+    },
+    {
+      "name": "D. Undav",
+      "tore": 1
+    },
+    {
+      "name": "Dženan Pejcinovic",
       "tore": 1
     }
   ]
