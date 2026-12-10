@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 37,
-  "aktualisiert": "2026-12-06",
+  "datenVersion": 38,
+  "aktualisiert": "2026-12-10",
   "saison": "2026-27",
   "hinweis": "Kumulative Smugglerwertung; S-Wert aus der offiziellen Kicktipp-Gesamtübersicht (ausgeschiedene Teilnehmer: letzter belegter Gesamtwert).",
-  "berechnetAm": "2026-12-06T20:24:10.085Z",
+  "berechnetAm": "2026-12-10T04:17:48.321Z",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -21565,7 +21565,7 @@
       "teilnehmerId": "pochzerjung",
       "teilnehmer": "PochzerJung",
       "punkte": 21,
-      "spieltagssiege": 2.5,
+      "spieltagssiege": 2,
       "exakt": 1,
       "differenz": 2,
       "tendenz": 5
@@ -21652,16 +21652,6 @@
     },
     {
       "platz": 25,
-      "teilnehmerId": "handgottes",
-      "teilnehmer": "HandGottes",
-      "punkte": 20,
-      "spieltagssiege": 0.65,
-      "exakt": 2,
-      "differenz": 2,
-      "tendenz": 2
-    },
-    {
-      "platz": 26,
       "teilnehmerId": "salas1904",
       "teilnehmer": "Salas1904",
       "punkte": 20,
@@ -21671,7 +21661,7 @@
       "tendenz": 4
     },
     {
-      "platz": 27,
+      "platz": 26,
       "teilnehmerId": "kevin",
       "teilnehmer": "Kevin",
       "punkte": 20,
@@ -21681,7 +21671,7 @@
       "tendenz": 2
     },
     {
-      "platz": 28,
+      "platz": 27,
       "teilnehmerId": "tortugasge",
       "teilnehmer": "TortugaSGE",
       "punkte": 20,
@@ -21691,11 +21681,21 @@
       "tendenz": 3
     },
     {
+      "platz": 28,
+      "teilnehmerId": "handgottes",
+      "teilnehmer": "HandGottes",
+      "punkte": 20,
+      "spieltagssiege": 0.15,
+      "exakt": 2,
+      "differenz": 2,
+      "tendenz": 2
+    },
+    {
       "platz": 29,
       "teilnehmerId": "bigdog",
       "teilnehmer": "Bigdog",
       "punkte": 19,
-      "spieltagssiege": 0.29,
+      "spieltagssiege": 1.29,
       "exakt": 1,
       "differenz": 2,
       "tendenz": 4
