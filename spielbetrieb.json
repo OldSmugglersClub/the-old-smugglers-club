@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "datenVersion": 74,
-  "aktualisiertAm": "2026-12-11T23:28:16.042Z",
+  "datenVersion": 75,
+  "aktualisiertAm": "2026-12-12T22:48:47.761Z",
   "aktiveSaison": "2026-27",
   "quelle": "TOSMC-Admin 7.1.11 Zwischenstand",
   "regeln": {
@@ -8507,14 +8507,38 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 4,
+            "auswaertstore": 2,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "dortmund",
-            "auswaertsTeamId": "augsburg"
+            "auswaertsTeamId": "augsburg",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-12T22:48:47.761Z",
+              "abgegeben": 61,
+              "nichtAbgegeben": 23,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 54,
+                  "prozent": 88.5
+                },
+                "2": {
+                  "anzahl": 3,
+                  "prozent": 4.9
+                },
+                "X": {
+                  "anzahl": 4,
+                  "prozent": 6.6
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-12T22:48:47.761Z"
           },
           {
             "id": "bl-2026-27-13-110",
@@ -8530,14 +8554,38 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "stuttgart",
-            "auswaertsTeamId": "union-berlin"
+            "auswaertsTeamId": "union-berlin",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-12T22:48:47.761Z",
+              "abgegeben": 61,
+              "nichtAbgegeben": 23,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 54,
+                  "prozent": 88.5
+                },
+                "2": {
+                  "anzahl": 2,
+                  "prozent": 3.3
+                },
+                "X": {
+                  "anzahl": 5,
+                  "prozent": 8.2
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-12T22:48:47.761Z"
           },
           {
             "id": "bl-2026-27-13-111",
@@ -8599,14 +8647,38 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "18:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 2,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-11-05",
             "heimTeamId": "moenchengladbach",
-            "auswaertsTeamId": "frankfurt"
+            "auswaertsTeamId": "frankfurt",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-12T22:48:47.761Z",
+              "abgegeben": 62,
+              "nichtAbgegeben": 22,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 6,
+                  "prozent": 9.7
+                },
+                "2": {
+                  "anzahl": 49,
+                  "prozent": 79
+                },
+                "X": {
+                  "anzahl": 7,
+                  "prozent": 11.3
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-12T22:48:47.761Z"
           },
           {
             "id": "bl-2026-27-13-114",
@@ -8634,7 +8706,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-11T23:28:16.042Z",
+              "stand": "2026-12-12T22:48:47.761Z",
               "abgegeben": 62,
               "nichtAbgegeben": 22,
               "verborgen": 0,
@@ -8653,7 +8725,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-11T23:28:16.042Z"
+            "aktualisiertAm": "2026-12-12T22:48:47.761Z"
           },
           {
             "id": "bl-2026-27-13-115",
@@ -8669,14 +8741,38 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 4,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "koeln",
-            "auswaertsTeamId": "rb-leipzig"
+            "auswaertsTeamId": "rb-leipzig",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-12T22:48:47.761Z",
+              "abgegeben": 61,
+              "nichtAbgegeben": 23,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 8,
+                  "prozent": 13.1
+                },
+                "2": {
+                  "anzahl": 46,
+                  "prozent": 75.4
+                },
+                "X": {
+                  "anzahl": 7,
+                  "prozent": 11.5
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-12T22:48:47.761Z"
           },
           {
             "id": "bl-2026-27-13-116",
@@ -8715,14 +8811,38 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 1,
+            "auswaertstore": 4,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "paderborn",
-            "auswaertsTeamId": "elversberg"
+            "auswaertsTeamId": "elversberg",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-12T22:48:47.761Z",
+              "abgegeben": 61,
+              "nichtAbgegeben": 23,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 22,
+                  "prozent": 36.1
+                },
+                "2": {
+                  "anzahl": 18,
+                  "prozent": 29.5
+                },
+                "X": {
+                  "anzahl": 21,
+                  "prozent": 34.4
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-12T22:48:47.761Z"
           },
           {
             "id": "bl-2026-27-14-118",
@@ -1101365,7 +1101485,7 @@
         "label": "Bundesliga",
         "runde": "13. Spieltag",
         "erstelltAm": "2026-12-11T23:27:28.991Z",
-        "aktualisiertAm": "2026-12-11T23:28:16.203Z",
+        "aktualisiertAm": "2026-12-12T22:48:47.924Z",
         "spiele": [
           {
             "id": "bl-2026-27-13-114",
@@ -1101407,14 +1101527,14 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 4,
+            "auswaertstore": 2,
+            "status": "beendet",
             "sonderwertungen": [],
             "quelleStand": "2026-07-30",
             "heimTeamId": "dortmund",
             "auswaertsTeamId": "augsburg",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
@@ -1101433,14 +1101553,14 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [],
             "quelleStand": "2026-07-30",
             "heimTeamId": "stuttgart",
             "auswaertsTeamId": "union-berlin",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
@@ -1101459,14 +1101579,14 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 4,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [],
             "quelleStand": "2026-07-30",
             "heimTeamId": "koeln",
             "auswaertsTeamId": "rb-leipzig",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
@@ -1101485,14 +1101605,14 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 1,
+            "auswaertstore": 4,
+            "status": "beendet",
             "sonderwertungen": [],
             "quelleStand": "2026-07-30",
             "heimTeamId": "paderborn",
             "auswaertsTeamId": "elversberg",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
@@ -1101511,14 +1101631,14 @@
             "datumAnzeige": "12.12.2026",
             "anstoss": "18:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 2,
+            "status": "beendet",
             "sonderwertungen": [],
             "quelleStand": "2026-11-05",
             "heimTeamId": "moenchengladbach",
             "auswaertsTeamId": "frankfurt",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
