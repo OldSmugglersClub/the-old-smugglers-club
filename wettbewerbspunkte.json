@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 38,
-  "aktualisiert": "2026-12-10",
+  "datenVersion": 39,
+  "aktualisiert": "2026-12-13",
   "saison": "2026-27",
-  "hinweis": "Kumulative Wettbewerbspunkte aus abgeschlossenen Aufträgen; S-Werte aus der offiziellen Kicktipp-Gesamtübersicht (ausgeschiedene Teilnehmer: letzter belegter Gesamtwert). Rang: Punkte, S-Wert, Anmeldedatum.",
-  "berechnetAm": "2026-12-10T04:17:48.321Z",
-  "quelle": "TOSMC-Admin 7.1.10",
+  "hinweis": "Kumulative Wertung des abgeschlossenen Wettbewerbs aus der zentralen Spielbetriebsdatenbank. Punkte und Statistiken der übrigen Wettbewerbe bleiben erhalten; S-Werte und Ränge werden mit der offiziellen Kicktipp-Gesamtübersicht synchronisiert.",
+  "berechnetAm": "2026-12-13T18:19:28.465Z",
+  "quelle": "TOSMC-Admin 7.1.13",
   "rangReferenz": {
     "applied": false,
     "reason": "mixed-or-missing-reference"
@@ -14,62 +14,82 @@
     {
       "wettbewerb": "smugglerauftrag",
       "label": "Smuggleraufträge",
-      "spieltage": 14,
-      "wertungen": 1337,
-      "punkte": 1408,
+      "spieltage": 15,
+      "wertungen": 1421,
+      "punkte": 1504,
       "rangliste": [
         {
           "platz": 1,
           "teilnehmerId": "mikoog",
           "teilnehmer": "MiKoog",
-          "punkte": 35,
+          "punkte": 37,
           "exakt": 4,
           "differenz": 3,
-          "tendenz": 3,
+          "tendenz": 4,
           "spieltagssiege": 0.54
         },
         {
           "platz": 2,
           "teilnehmerId": "dani1893",
           "teilnehmer": "Dani1893",
-          "punkte": 31,
+          "punkte": 33,
           "exakt": 4,
           "differenz": 1,
-          "tendenz": 4,
+          "tendenz": 5,
           "spieltagssiege": 1.32
         },
         {
           "platz": 3,
           "teilnehmerId": "wildemoni",
           "teilnehmer": "WildeMoni",
-          "punkte": 29,
+          "punkte": 31,
           "exakt": 4,
           "differenz": 1,
-          "tendenz": 3,
+          "tendenz": 4,
           "spieltagssiege": 1.45
         },
         {
           "platz": 4,
           "teilnehmerId": "opipeter",
           "teilnehmer": "Opipeter",
-          "punkte": 27,
+          "punkte": 29,
           "exakt": 3,
           "differenz": 2,
-          "tendenz": 3,
+          "tendenz": 4,
           "spieltagssiege": 1.25
         },
         {
           "platz": 5,
           "teilnehmerId": "andy1304",
           "teilnehmer": "Andy1304",
-          "punkte": 27,
+          "punkte": 29,
           "exakt": 3,
           "differenz": 2,
-          "tendenz": 3,
+          "tendenz": 4,
           "spieltagssiege": 0.74
         },
         {
           "platz": 6,
+          "teilnehmerId": "g-threepwood",
+          "teilnehmer": "G.Threepwood",
+          "punkte": 28,
+          "exakt": 3,
+          "differenz": 3,
+          "tendenz": 2,
+          "spieltagssiege": 1.29
+        },
+        {
+          "platz": 7,
+          "teilnehmerId": "finch",
+          "teilnehmer": "Finch",
+          "punkte": 28,
+          "exakt": 3,
+          "differenz": 1,
+          "tendenz": 5,
+          "spieltagssiege": 0.26
+        },
+        {
+          "platz": 8,
           "teilnehmerId": "marius",
           "teilnehmer": "Marius",
           "punkte": 27,
@@ -79,7 +99,17 @@
           "spieltagssiege": 0.48
         },
         {
-          "platz": 7,
+          "platz": 9,
+          "teilnehmerId": "kleinersachse",
+          "teilnehmer": "kleinersachse",
+          "punkte": 27,
+          "exakt": 2,
+          "differenz": 1,
+          "tendenz": 7,
+          "spieltagssiege": 0.38
+        },
+        {
+          "platz": 10,
           "teilnehmerId": "sam-entspender",
           "teilnehmer": "SAM_ENTSPENDER",
           "punkte": 27,
@@ -89,17 +119,7 @@
           "spieltagssiege": 0.3
         },
         {
-          "platz": 8,
-          "teilnehmerId": "g-threepwood",
-          "teilnehmer": "G.Threepwood",
-          "punkte": 26,
-          "exakt": 3,
-          "differenz": 3,
-          "tendenz": 1,
-          "spieltagssiege": 1.29
-        },
-        {
-          "platz": 9,
+          "platz": 11,
           "teilnehmerId": "baslermario",
           "teilnehmer": "baslermario",
           "punkte": 26,
@@ -109,27 +129,27 @@
           "spieltagssiege": 0.44
         },
         {
-          "platz": 10,
-          "teilnehmerId": "finch",
-          "teilnehmer": "Finch",
-          "punkte": 26,
-          "exakt": 3,
-          "differenz": 1,
-          "tendenz": 4,
-          "spieltagssiege": 0.26
-        },
-        {
-          "platz": 11,
-          "teilnehmerId": "kleinersachse",
-          "teilnehmer": "kleinersachse",
+          "platz": 12,
+          "teilnehmerId": "waltersen",
+          "teilnehmer": "Waltersen",
           "punkte": 25,
           "exakt": 2,
           "differenz": 1,
           "tendenz": 6,
-          "spieltagssiege": 0.38
+          "spieltagssiege": 0.19
         },
         {
-          "platz": 12,
+          "platz": 13,
+          "teilnehmerId": "cobra75",
+          "teilnehmer": "Cobra75",
+          "punkte": 24,
+          "exakt": 2,
+          "differenz": 2,
+          "tendenz": 4,
+          "spieltagssiege": 1.09
+        },
+        {
+          "platz": 14,
           "teilnehmerId": "eckes2359",
           "teilnehmer": "Eckes2359",
           "punkte": 24,
@@ -139,9 +159,79 @@
           "spieltagssiege": 0.74
         },
         {
-          "platz": 13,
-          "teilnehmerId": "waltersen",
-          "teilnehmer": "Waltersen",
+          "platz": 15,
+          "teilnehmerId": "vebfriwiwerk",
+          "teilnehmer": "VebFriwiwerk",
+          "punkte": 24,
+          "exakt": 2,
+          "differenz": 2,
+          "tendenz": 4,
+          "spieltagssiege": 0.54
+        },
+        {
+          "platz": 16,
+          "teilnehmerId": "pochzerjung",
+          "teilnehmer": "PochzerJung",
+          "punkte": 23,
+          "exakt": 1,
+          "differenz": 2,
+          "tendenz": 6,
+          "spieltagssiege": 1.9
+        },
+        {
+          "platz": 17,
+          "teilnehmerId": "stevie26",
+          "teilnehmer": "Stevie26",
+          "punkte": 23,
+          "exakt": 1,
+          "differenz": 2,
+          "tendenz": 6,
+          "spieltagssiege": 1.73
+        },
+        {
+          "platz": 18,
+          "teilnehmerId": "seboso",
+          "teilnehmer": "Seboso",
+          "punkte": 23,
+          "exakt": 2,
+          "differenz": 1,
+          "tendenz": 5,
+          "spieltagssiege": 0.98
+        },
+        {
+          "platz": 19,
+          "teilnehmerId": "realzaragoza",
+          "teilnehmer": "Realzaragoza",
+          "punkte": 23,
+          "exakt": 1,
+          "differenz": 2,
+          "tendenz": 6,
+          "spieltagssiege": 0.29
+        },
+        {
+          "platz": 20,
+          "teilnehmerId": "sven-huhn",
+          "teilnehmer": "Sven_Huhn",
+          "punkte": 23,
+          "exakt": 3,
+          "differenz": 0,
+          "tendenz": 4,
+          "spieltagssiege": 0.24
+        },
+        {
+          "platz": 21,
+          "teilnehmerId": "dominik1966",
+          "teilnehmer": "dominik1966",
+          "punkte": 23,
+          "exakt": 1,
+          "differenz": 2,
+          "tendenz": 6,
+          "spieltagssiege": 0.23
+        },
+        {
+          "platz": 22,
+          "teilnehmerId": "maikiliii",
+          "teilnehmer": "Maikiliii",
           "punkte": 23,
           "exakt": 2,
           "differenz": 1,
@@ -149,127 +239,97 @@
           "spieltagssiege": 0.19
         },
         {
-          "platz": 14,
-          "teilnehmerId": "cobra75",
-          "teilnehmer": "Cobra75",
-          "punkte": 22,
-          "exakt": 2,
-          "differenz": 2,
-          "tendenz": 3,
-          "spieltagssiege": 1.09
-        },
-        {
-          "platz": 15,
-          "teilnehmerId": "vebfriwiwerk",
-          "teilnehmer": "VebFriwiwerk",
-          "punkte": 22,
-          "exakt": 2,
-          "differenz": 2,
-          "tendenz": 3,
-          "spieltagssiege": 0.54
-        },
-        {
-          "platz": 16,
-          "teilnehmerId": "pochzerjung",
-          "teilnehmer": "PochzerJung",
-          "punkte": 21,
-          "exakt": 1,
-          "differenz": 2,
-          "tendenz": 5,
-          "spieltagssiege": 1.9
-        },
-        {
-          "platz": 17,
-          "teilnehmerId": "seboso",
-          "teilnehmer": "Seboso",
-          "punkte": 21,
-          "exakt": 2,
-          "differenz": 1,
-          "tendenz": 4,
-          "spieltagssiege": 0.98
-        },
-        {
-          "platz": 18,
-          "teilnehmerId": "realzaragoza",
-          "teilnehmer": "Realzaragoza",
-          "punkte": 21,
-          "exakt": 1,
-          "differenz": 2,
-          "tendenz": 5,
-          "spieltagssiege": 0.29
-        },
-        {
-          "platz": 19,
-          "teilnehmerId": "sven-huhn",
-          "teilnehmer": "Sven_Huhn",
-          "punkte": 21,
-          "exakt": 3,
-          "differenz": 0,
-          "tendenz": 3,
-          "spieltagssiege": 0.24
-        },
-        {
-          "platz": 20,
-          "teilnehmerId": "dominik1966",
-          "teilnehmer": "dominik1966",
-          "punkte": 21,
-          "exakt": 1,
-          "differenz": 2,
-          "tendenz": 5,
-          "spieltagssiege": 0.23
-        },
-        {
-          "platz": 21,
-          "teilnehmerId": "maikiliii",
-          "teilnehmer": "Maikiliii",
-          "punkte": 21,
-          "exakt": 2,
-          "differenz": 1,
-          "tendenz": 4,
-          "spieltagssiege": 0.19
-        },
-        {
-          "platz": 22,
+          "platz": 23,
           "teilnehmerId": "mariusv",
           "teilnehmer": "mariusv",
-          "punkte": 21,
+          "punkte": 23,
           "exakt": 1,
           "differenz": 2,
-          "tendenz": 5,
-          "spieltagssiege": 0.18
-        },
-        {
-          "platz": 23,
-          "teilnehmerId": "stevie26",
-          "teilnehmer": "Stevie26",
-          "punkte": 20,
-          "exakt": 1,
-          "differenz": 1,
           "tendenz": 6,
-          "spieltagssiege": 1.73
+          "spieltagssiege": 0.18
         },
         {
           "platz": 24,
           "teilnehmerId": "olympiakos",
           "teilnehmer": "Olympiakos",
-          "punkte": 20,
+          "punkte": 22,
           "exakt": 2,
           "differenz": 2,
-          "tendenz": 2,
+          "tendenz": 3,
           "spieltagssiege": 1.22
         },
         {
           "platz": 25,
           "teilnehmerId": "salas1904",
           "teilnehmer": "Salas1904",
-          "punkte": 20,
+          "punkte": 22,
           "exakt": 0,
           "differenz": 4,
-          "tendenz": 4,
+          "tendenz": 5,
           "spieltagssiege": 0.23
         },
         {
           "platz": 26,
+          "teilnehmerId": "tortugasge",
+          "teilnehmer": "TortugaSGE",
+          "punkte": 22,
+          "exakt": 1,
+          "differenz": 3,
+          "tendenz": 4,
+          "spieltagssiege": 0.18
+        },
+        {
+          "platz": 27,
+          "teilnehmerId": "handgottes",
+          "teilnehmer": "HandGottes",
+          "punkte": 22,
+          "exakt": 2,
+          "differenz": 2,
+          "tendenz": 3,
+          "spieltagssiege": 0.15
+        },
+        {
+          "platz": 28,
+          "teilnehmerId": "adamj",
+          "teilnehmer": "AdamJ",
+          "punkte": 21,
+          "exakt": 1,
+          "differenz": 2,
+          "tendenz": 5,
+          "spieltagssiege": 0.2
+        },
+        {
+          "platz": 29,
+          "teilnehmerId": "hardy17",
+          "teilnehmer": "Hardy17",
+          "punkte": 20,
+          "exakt": 1,
+          "differenz": 1,
+          "tendenz": 6,
+          "spieltagssiege": 0.96
+        },
+        {
+          "platz": 30,
+          "teilnehmerId": "gruber",
+          "teilnehmer": "gRuBer",
+          "punkte": 20,
+          "exakt": 2,
+          "differenz": 2,
+          "tendenz": 2,
+          "spieltagssiege": 0.68
+        },
+        {
+          "platz": 31,
+          "teilnehmerId": "manuel",
+          "teilnehmer": "Manuel",
+          "punkte": 20,
+          "exakt": 2,
+          "differenz": 0,
+          "tendenz": 5,
+          "spieltagssiege": 0.18
+        },
+        {
+          "platz": 32,
           "teilnehmerId": "kevin",
           "teilnehmer": "Kevin",
           "punkte": 20,
@@ -279,27 +339,17 @@
           "spieltagssiege": 0.18
         },
         {
-          "platz": 27,
-          "teilnehmerId": "tortugasge",
-          "teilnehmer": "TortugaSGE",
-          "punkte": 20,
-          "exakt": 1,
-          "differenz": 3,
-          "tendenz": 3,
-          "spieltagssiege": 0.18
-        },
-        {
-          "platz": 28,
-          "teilnehmerId": "handgottes",
-          "teilnehmer": "HandGottes",
-          "punkte": 20,
+          "platz": 33,
+          "teilnehmerId": "kev1999",
+          "teilnehmer": "Kev1999",
+          "punkte": 19,
           "exakt": 2,
-          "differenz": 2,
-          "tendenz": 2,
-          "spieltagssiege": 0.15
+          "differenz": 1,
+          "tendenz": 3,
+          "spieltagssiege": 1.3
         },
         {
-          "platz": 29,
+          "platz": 34,
           "teilnehmerId": "bigdog",
           "teilnehmer": "Bigdog",
           "punkte": 19,
@@ -309,7 +359,17 @@
           "spieltagssiege": 1.29
         },
         {
-          "platz": 30,
+          "platz": 35,
+          "teilnehmerId": "11le",
+          "teilnehmer": "11LE",
+          "punkte": 19,
+          "exakt": 2,
+          "differenz": 1,
+          "tendenz": 3,
+          "spieltagssiege": 0.43
+        },
+        {
+          "platz": 36,
           "teilnehmerId": "jwfussball",
           "teilnehmer": "JWFUSSBALL",
           "punkte": 19,
@@ -319,17 +379,7 @@
           "spieltagssiege": 0.25
         },
         {
-          "platz": 31,
-          "teilnehmerId": "adamj",
-          "teilnehmer": "AdamJ",
-          "punkte": 19,
-          "exakt": 1,
-          "differenz": 2,
-          "tendenz": 4,
-          "spieltagssiege": 0.2
-        },
-        {
-          "platz": 32,
+          "platz": 37,
           "teilnehmerId": "tribuna33",
           "teilnehmer": "TRIBUNA33",
           "punkte": 19,
@@ -339,7 +389,7 @@
           "spieltagssiege": 0.19
         },
         {
-          "platz": 33,
+          "platz": 38,
           "teilnehmerId": "gerrit1887",
           "teilnehmer": "Gerrit1887",
           "punkte": 19,
@@ -349,7 +399,7 @@
           "spieltagssiege": 0.17
         },
         {
-          "platz": 34,
+          "platz": 39,
           "teilnehmerId": "steff77",
           "teilnehmer": "Steff77",
           "punkte": 18,
@@ -359,37 +409,17 @@
           "spieltagssiege": 1.15
         },
         {
-          "platz": 35,
-          "teilnehmerId": "hardy17",
-          "teilnehmer": "Hardy17",
+          "platz": 40,
+          "teilnehmerId": "souvard",
+          "teilnehmer": "Souvard",
           "punkte": 18,
-          "exakt": 1,
-          "differenz": 1,
-          "tendenz": 5,
-          "spieltagssiege": 0.96
-        },
-        {
-          "platz": 36,
-          "teilnehmerId": "gruber",
-          "teilnehmer": "gRuBer",
-          "punkte": 18,
-          "exakt": 2,
+          "exakt": 0,
           "differenz": 2,
-          "tendenz": 1,
-          "spieltagssiege": 0.68
+          "tendenz": 6,
+          "spieltagssiege": 0.17
         },
         {
-          "platz": 37,
-          "teilnehmerId": "manuel",
-          "teilnehmer": "Manuel",
-          "punkte": 18,
-          "exakt": 2,
-          "differenz": 0,
-          "tendenz": 4,
-          "spieltagssiege": 0.18
-        },
-        {
-          "platz": 38,
+          "platz": 41,
           "teilnehmerId": "g-1000",
           "teilnehmer": "G.1000",
           "punkte": 18,
@@ -399,17 +429,37 @@
           "spieltagssiege": 0.17
         },
         {
-          "platz": 39,
-          "teilnehmerId": "kev1999",
-          "teilnehmer": "Kev1999",
-          "punkte": 17,
+          "platz": 42,
+          "teilnehmerId": "bvb09-opam",
+          "teilnehmer": "BvB09-OpaM",
+          "punkte": 18,
           "exakt": 2,
-          "differenz": 1,
-          "tendenz": 2,
-          "spieltagssiege": 1.3
+          "differenz": 0,
+          "tendenz": 4,
+          "spieltagssiege": 0.16
         },
         {
-          "platz": 40,
+          "platz": 43,
+          "teilnehmerId": "sgbw",
+          "teilnehmer": "sgbw",
+          "punkte": 18,
+          "exakt": 1,
+          "differenz": 1,
+          "tendenz": 5,
+          "spieltagssiege": 0.14
+        },
+        {
+          "platz": 44,
+          "teilnehmerId": "cobra",
+          "teilnehmer": "cobra",
+          "punkte": 18,
+          "exakt": 0,
+          "differenz": 2,
+          "tendenz": 6,
+          "spieltagssiege": 0.13
+        },
+        {
+          "platz": 45,
           "teilnehmerId": "oifinger",
           "teilnehmer": "Oifinger",
           "punkte": 17,
@@ -419,17 +469,7 @@
           "spieltagssiege": 0.62
         },
         {
-          "platz": 41,
-          "teilnehmerId": "11le",
-          "teilnehmer": "11LE",
-          "punkte": 17,
-          "exakt": 2,
-          "differenz": 1,
-          "tendenz": 2,
-          "spieltagssiege": 0.43
-        },
-        {
-          "platz": 42,
+          "platz": 46,
           "teilnehmerId": "rk69",
           "teilnehmer": "RK69",
           "punkte": 17,
@@ -439,7 +479,57 @@
           "spieltagssiege": 0.23
         },
         {
-          "platz": 43,
+          "platz": 47,
+          "teilnehmerId": "playboymarc88",
+          "teilnehmer": "PlayBoyMarc88",
+          "punkte": 17,
+          "exakt": 1,
+          "differenz": 0,
+          "tendenz": 6,
+          "spieltagssiege": 0.21
+        },
+        {
+          "platz": 48,
+          "teilnehmerId": "glatze583",
+          "teilnehmer": "Glatze583",
+          "punkte": 17,
+          "exakt": 0,
+          "differenz": 3,
+          "tendenz": 4,
+          "spieltagssiege": 0.11
+        },
+        {
+          "platz": 49,
+          "teilnehmerId": "xib0o",
+          "teilnehmer": "Xib0o",
+          "punkte": 16,
+          "exakt": 2,
+          "differenz": 0,
+          "tendenz": 3,
+          "spieltagssiege": 1.64
+        },
+        {
+          "platz": 50,
+          "teilnehmerId": "luki1887",
+          "teilnehmer": "Luki1887",
+          "punkte": 16,
+          "exakt": 1,
+          "differenz": 1,
+          "tendenz": 4,
+          "spieltagssiege": 1.31
+        },
+        {
+          "platz": 51,
+          "teilnehmerId": "pauli",
+          "teilnehmer": "Pauli",
+          "punkte": 16,
+          "exakt": 2,
+          "differenz": 0,
+          "tendenz": 3,
+          "spieltagssiege": 0.5
+        },
+        {
+          "platz": 52,
           "teilnehmerId": "sam2004",
           "teilnehmer": "Sam2004",
           "punkte": 16,
@@ -449,7 +539,7 @@
           "spieltagssiege": 0.23
         },
         {
-          "platz": 44,
+          "platz": 53,
           "teilnehmerId": "flokicker94",
           "teilnehmer": "FloKicker94",
           "punkte": 16,
@@ -459,67 +549,27 @@
           "spieltagssiege": 0.18
         },
         {
-          "platz": 45,
-          "teilnehmerId": "souvard",
-          "teilnehmer": "Souvard",
-          "punkte": 16,
-          "exakt": 0,
-          "differenz": 2,
-          "tendenz": 5,
-          "spieltagssiege": 0.17
-        },
-        {
-          "platz": 46,
-          "teilnehmerId": "bvb09-opam",
-          "teilnehmer": "BvB09-OpaM",
-          "punkte": 16,
-          "exakt": 2,
-          "differenz": 0,
-          "tendenz": 3,
-          "spieltagssiege": 0.16
-        },
-        {
-          "platz": 47,
-          "teilnehmerId": "sgbw",
-          "teilnehmer": "sgbw",
+          "platz": 54,
+          "teilnehmerId": "marc86",
+          "teilnehmer": "Marc86",
           "punkte": 16,
           "exakt": 1,
           "differenz": 1,
           "tendenz": 4,
-          "spieltagssiege": 0.14
+          "spieltagssiege": 0.16
         },
         {
-          "platz": 48,
-          "teilnehmerId": "cobra",
-          "teilnehmer": "cobra",
+          "platz": 55,
+          "teilnehmerId": "flying-dutchman",
+          "teilnehmer": "Flying-Dutchman",
           "punkte": 16,
-          "exakt": 0,
-          "differenz": 2,
-          "tendenz": 5,
-          "spieltagssiege": 0.13
-        },
-        {
-          "platz": 49,
-          "teilnehmerId": "playboymarc88",
-          "teilnehmer": "PlayBoyMarc88",
-          "punkte": 15,
           "exakt": 1,
-          "differenz": 0,
-          "tendenz": 5,
-          "spieltagssiege": 0.21
-        },
-        {
-          "platz": 50,
-          "teilnehmerId": "glatze583",
-          "teilnehmer": "Glatze583",
-          "punkte": 15,
-          "exakt": 0,
-          "differenz": 3,
-          "tendenz": 3,
+          "differenz": 1,
+          "tendenz": 4,
           "spieltagssiege": 0.11
         },
         {
-          "platz": 51,
+          "platz": 56,
           "teilnehmerId": "best10",
           "teilnehmer": "Best10",
           "punkte": 15,
@@ -529,27 +579,7 @@
           "spieltagssiege": 0.07
         },
         {
-          "platz": 52,
-          "teilnehmerId": "xib0o",
-          "teilnehmer": "Xib0o",
-          "punkte": 14,
-          "exakt": 2,
-          "differenz": 0,
-          "tendenz": 2,
-          "spieltagssiege": 1.64
-        },
-        {
-          "platz": 53,
-          "teilnehmerId": "luki1887",
-          "teilnehmer": "Luki1887",
-          "punkte": 14,
-          "exakt": 1,
-          "differenz": 1,
-          "tendenz": 3,
-          "spieltagssiege": 1.31
-        },
-        {
-          "platz": 54,
+          "platz": 57,
           "teilnehmerId": "lattenkracher",
           "teilnehmer": "Lattenkracher",
           "punkte": 14,
@@ -559,37 +589,47 @@
           "spieltagssiege": 0.67
         },
         {
-          "platz": 55,
-          "teilnehmerId": "pauli",
-          "teilnehmer": "Pauli",
+          "platz": 58,
+          "teilnehmerId": "zweikampfgott",
+          "teilnehmer": "ZweikampfGott",
           "punkte": 14,
           "exakt": 2,
           "differenz": 0,
           "tendenz": 2,
-          "spieltagssiege": 0.5
+          "spieltagssiege": 0.13
         },
         {
-          "platz": 56,
-          "teilnehmerId": "marc86",
-          "teilnehmer": "Marc86",
-          "punkte": 14,
+          "platz": 59,
+          "teilnehmerId": "mythos",
+          "teilnehmer": "Mythos",
+          "punkte": 13,
           "exakt": 1,
-          "differenz": 1,
-          "tendenz": 3,
-          "spieltagssiege": 0.16
+          "differenz": 0,
+          "tendenz": 4,
+          "spieltagssiege": 1.59
         },
         {
-          "platz": 57,
-          "teilnehmerId": "flying-dutchman",
-          "teilnehmer": "Flying-Dutchman",
-          "punkte": 14,
-          "exakt": 1,
+          "platz": 60,
+          "teilnehmerId": "kevinhick",
+          "teilnehmer": "Kevinhick",
+          "punkte": 13,
+          "exakt": 0,
           "differenz": 1,
-          "tendenz": 3,
-          "spieltagssiege": 0.11
+          "tendenz": 5,
+          "spieltagssiege": 0.53
         },
         {
-          "platz": 58,
+          "platz": 61,
+          "teilnehmerId": "mrjensationell",
+          "teilnehmer": "MrJensationell",
+          "punkte": 13,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 5,
+          "spieltagssiege": 0.07
+        },
+        {
+          "platz": 62,
           "teilnehmerId": "mary-grace",
           "teilnehmer": "Mary-Grace",
           "punkte": 12,
@@ -599,7 +639,17 @@
           "spieltagssiege": 0.4
         },
         {
-          "platz": 59,
+          "platz": 63,
+          "teilnehmerId": "18amfg99",
+          "teilnehmer": "18AMFG99",
+          "punkte": 12,
+          "exakt": 0,
+          "differenz": 2,
+          "tendenz": 3,
+          "spieltagssiege": 0.25
+        },
+        {
+          "platz": 64,
           "teilnehmerId": "jakob",
           "teilnehmer": "Jakob",
           "punkte": 12,
@@ -609,7 +659,7 @@
           "spieltagssiege": 0.16
         },
         {
-          "platz": 60,
+          "platz": 65,
           "teilnehmerId": "ximmox",
           "teilnehmer": "xIMMOx",
           "punkte": 12,
@@ -619,37 +669,7 @@
           "spieltagssiege": 0.15
         },
         {
-          "platz": 61,
-          "teilnehmerId": "zweikampfgott",
-          "teilnehmer": "ZweikampfGott",
-          "punkte": 12,
-          "exakt": 2,
-          "differenz": 0,
-          "tendenz": 1,
-          "spieltagssiege": 0.13
-        },
-        {
-          "platz": 62,
-          "teilnehmerId": "mythos",
-          "teilnehmer": "Mythos",
-          "punkte": 11,
-          "exakt": 1,
-          "differenz": 0,
-          "tendenz": 3,
-          "spieltagssiege": 1.59
-        },
-        {
-          "platz": 63,
-          "teilnehmerId": "mrjensationell",
-          "teilnehmer": "MrJensationell",
-          "punkte": 11,
-          "exakt": 0,
-          "differenz": 1,
-          "tendenz": 4,
-          "spieltagssiege": 0.07
-        },
-        {
-          "platz": 64,
+          "platz": 66,
           "teilnehmerId": "co",
           "teilnehmer": "Co",
           "punkte": 11,
@@ -657,26 +677,6 @@
           "differenz": 1,
           "tendenz": 4,
           "spieltagssiege": 0.02
-        },
-        {
-          "platz": 65,
-          "teilnehmerId": "kevinhick",
-          "teilnehmer": "Kevinhick",
-          "punkte": 10,
-          "exakt": 0,
-          "differenz": 0,
-          "tendenz": 5,
-          "spieltagssiege": 0.53
-        },
-        {
-          "platz": 66,
-          "teilnehmerId": "18amfg99",
-          "teilnehmer": "18AMFG99",
-          "punkte": 10,
-          "exakt": 0,
-          "differenz": 2,
-          "tendenz": 2,
-          "spieltagssiege": 0.25
         },
         {
           "platz": 67,
@@ -890,6 +890,16 @@
         },
         {
           "platz": 88,
+          "teilnehmerId": "max",
+          "teilnehmer": "Max",
+          "punkte": 4,
+          "exakt": 0,
+          "differenz": 0,
+          "tendenz": 2,
+          "spieltagssiege": 0.02
+        },
+        {
+          "platz": 89,
           "teilnehmerId": "urkel",
           "teilnehmer": "Urkel",
           "punkte": 4,
@@ -899,7 +909,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 89,
+          "platz": 90,
           "teilnehmerId": "jungunddurstig",
           "teilnehmer": "JungundDurstig",
           "punkte": 3,
@@ -909,7 +919,7 @@
           "spieltagssiege": 0.06
         },
         {
-          "platz": 90,
+          "platz": 91,
           "teilnehmerId": "audauzvares",
           "teilnehmer": "Audauzvares",
           "punkte": 2,
@@ -919,7 +929,7 @@
           "spieltagssiege": 0.02
         },
         {
-          "platz": 91,
+          "platz": 92,
           "teilnehmerId": "maxpam",
           "teilnehmer": "MaxPam",
           "punkte": 2,
@@ -929,19 +939,9 @@
           "spieltagssiege": 0.02
         },
         {
-          "platz": 92,
+          "platz": 93,
           "teilnehmerId": "bene",
           "teilnehmer": "Bene",
-          "punkte": 2,
-          "exakt": 0,
-          "differenz": 0,
-          "tendenz": 1,
-          "spieltagssiege": 0.02
-        },
-        {
-          "platz": 93,
-          "teilnehmerId": "max",
-          "teilnehmer": "Max",
           "punkte": 2,
           "exakt": 0,
           "differenz": 0,
@@ -970,6 +970,16 @@
         },
         {
           "platz": 96,
+          "teilnehmerId": "sunshineonleith",
+          "teilnehmer": "SunshineOnLeith",
+          "punkte": 2,
+          "exakt": 0,
+          "differenz": 0,
+          "tendenz": 1,
+          "spieltagssiege": 0
+        },
+        {
+          "platz": 97,
           "teilnehmerId": "moosmuzel",
           "teilnehmer": "Moosmuzel",
           "punkte": 0,
@@ -979,7 +989,7 @@
           "spieltagssiege": 1
         },
         {
-          "platz": 97,
+          "platz": 98,
           "teilnehmerId": "heini1860",
           "teilnehmer": "Heini1860",
           "punkte": 0,
@@ -989,7 +999,7 @@
           "spieltagssiege": 0.5
         },
         {
-          "platz": 98,
+          "platz": 99,
           "teilnehmerId": "alex2507",
           "teilnehmer": "Alex2507",
           "punkte": 0,
@@ -999,7 +1009,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 99,
+          "platz": 100,
           "teilnehmerId": "lucaspodolski",
           "teilnehmer": "LucasPodolski",
           "punkte": 0,
@@ -1009,7 +1019,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 100,
+          "platz": 101,
           "teilnehmerId": "birgit-blaubart",
           "teilnehmer": "Birgit_Blaubart",
           "punkte": 0,
@@ -1019,7 +1029,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 101,
+          "platz": 102,
           "teilnehmerId": "milad",
           "teilnehmer": "Milad",
           "punkte": 0,
@@ -1029,7 +1039,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 102,
+          "platz": 103,
           "teilnehmerId": "fcahnungslos",
           "teilnehmer": "FCAhnungslos",
           "punkte": 0,
@@ -1039,7 +1049,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 103,
+          "platz": 104,
           "teilnehmerId": "kunstblume",
           "teilnehmer": "Kunstblume",
           "punkte": 0,
@@ -1049,7 +1059,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 104,
+          "platz": 105,
           "teilnehmerId": "ddd",
           "teilnehmer": "Ddd",
           "punkte": 0,
@@ -1059,7 +1069,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 105,
+          "platz": 106,
           "teilnehmerId": "gordinho",
           "teilnehmer": "Gordinho",
           "punkte": 0,
@@ -1069,7 +1079,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 106,
+          "platz": 107,
           "teilnehmerId": "benjamin",
           "teilnehmer": "Benjamin",
           "punkte": 0,
@@ -1079,7 +1089,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 107,
+          "platz": 108,
           "teilnehmerId": "majus",
           "teilnehmer": "Majus",
           "punkte": 0,
@@ -1089,7 +1099,7 @@
           "spieltagssiege": 0
         },
         {
-          "platz": 108,
+          "platz": 109,
           "teilnehmerId": "olise",
           "teilnehmer": "Olise",
           "punkte": 0,
@@ -1103,16 +1113,16 @@
         {
           "platz": 1,
           "team": "Old Smugglers Team",
-          "punktesumme": 287,
+          "punktesumme": 307,
           "mitglieder": 22,
-          "durchschnitt": 13.05
+          "durchschnitt": 13.95
         },
         {
           "platz": 2,
           "team": "New Smugglers Team",
-          "punktesumme": 1121,
-          "mitglieder": 86,
-          "durchschnitt": 13.03
+          "punktesumme": 1197,
+          "mitglieder": 87,
+          "durchschnitt": 13.76
         }
       ]
     },
