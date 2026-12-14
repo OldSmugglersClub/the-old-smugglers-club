@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 66,
-  "aktualisiert": "2026-12-13",
+  "datenVersion": 67,
+  "aktualisiert": "2026-12-14",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -19,15 +19,15 @@
       "tore": 8
     },
     {
+      "name": "I. Matanovic",
+      "tore": 8
+    },
+    {
       "name": "P. Tietz",
       "tore": 8
     },
     {
       "name": "M. Olise",
-      "tore": 7
-    },
-    {
-      "name": "I. Matanovic",
       "tore": 7
     },
     {
@@ -40,6 +40,10 @@
     },
     {
       "name": "S. El Mala",
+      "tore": 6
+    },
+    {
+      "name": "Y. Suzuki",
       "tore": 6
     },
     {
@@ -60,10 +64,6 @@
     },
     {
       "name": "S. Guirassy",
-      "tore": 5
-    },
-    {
-      "name": "Y. Suzuki",
       "tore": 5
     },
     {
@@ -143,6 +143,10 @@
       "tore": 3
     },
     {
+      "name": "C. Kofane",
+      "tore": 3
+    },
+    {
       "name": "A. Kade",
       "tore": 3
     },
@@ -179,7 +183,15 @@
       "tore": 3
     },
     {
+      "name": "N. Brown",
+      "tore": 3
+    },
+    {
       "name": "M. Moore",
+      "tore": 3
+    },
+    {
+      "name": "A. Moreira",
       "tore": 3
     },
     {
@@ -204,10 +216,6 @@
     },
     {
       "name": "Thijs Dallinga",
-      "tore": 2
-    },
-    {
-      "name": "C. Kofane",
       "tore": 2
     },
     {
@@ -303,15 +311,11 @@
       "tore": 2
     },
     {
-      "name": "B. Conté",
-      "tore": 2
-    },
-    {
       "name": "T. Moffi",
       "tore": 2
     },
     {
-      "name": "N. Brown",
+      "name": "B. Conté",
       "tore": 2
     },
     {
@@ -347,7 +351,7 @@
       "tore": 2
     },
     {
-      "name": "A. Moreira",
+      "name": "F. Asllani",
       "tore": 2
     },
     {
@@ -368,6 +372,10 @@
     },
     {
       "name": "D. Zeitler",
+      "tore": 2
+    },
+    {
+      "name": "A. Hlozek",
       "tore": 2
     },
     {
@@ -467,11 +475,15 @@
       "tore": 1
     },
     {
+      "name": "N. Schlotterbeck",
+      "tore": 1
+    },
+    {
       "name": "Daniel Svensson",
       "tore": 1
     },
     {
-      "name": "N. Schlotterbeck",
+      "name": "J. Quansah",
       "tore": 1
     },
     {
@@ -480,10 +492,6 @@
     },
     {
       "name": "R. Andrich",
-      "tore": 1
-    },
-    {
-      "name": "J. Quansah",
       "tore": 1
     },
     {
@@ -527,11 +535,11 @@
       "tore": 1
     },
     {
-      "name": "M. Moerstedt",
+      "name": "A. Kramaric",
       "tore": 1
     },
     {
-      "name": "A. Kramaric",
+      "name": "M. Moerstedt",
       "tore": 1
     },
     {
@@ -559,11 +567,11 @@
       "tore": 1
     },
     {
-      "name": "Shafiq Nandja",
+      "name": "A. Grønbæk",
       "tore": 1
     },
     {
-      "name": "A. Grønbæk",
+      "name": "Shafiq Nandja",
       "tore": 1
     },
     {
@@ -596,10 +604,6 @@
     },
     {
       "name": "J. Adamu",
-      "tore": 1
-    },
-    {
-      "name": "F. Asllani",
       "tore": 1
     },
     {
@@ -692,6 +696,14 @@
     },
     {
       "name": "J. Maluze",
+      "tore": 1
+    },
+    {
+      "name": "Niklas Beste",
+      "tore": 1
+    },
+    {
+      "name": "M. Tillman",
       "tore": 1
     }
   ]
