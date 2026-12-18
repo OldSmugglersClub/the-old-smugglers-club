@@ -6725,14 +6725,38 @@
           "datumAnzeige": "18.12.2026",
           "anstoss": "20:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 0,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "bayern-muenchen",
-          "auswaertsTeamId": "werder-bremen"
+          "auswaertsTeamId": "werder-bremen",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-18T22:42:57.462Z",
+            "abgegeben": 63,
+            "nichtAbgegeben": 21,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 54,
+                "prozent": 85.7
+              },
+              "2": {
+                "anzahl": 2,
+                "prozent": 3.2
+              },
+              "X": {
+                "anzahl": 7,
+                "prozent": 11.1
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-18T22:42:57.462Z"
         },
         {
           "id": "bl-2026-27-14-119",
@@ -17841,6 +17865,6 @@
       ]
     }
   ],
-  "datenVersion": 132,
-  "aktualisiert": "2026-12-13"
+  "datenVersion": 133,
+  "aktualisiert": "2026-12-18"
 }
