@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 67,
-  "aktualisiert": "2026-12-14",
+  "datenVersion": 68,
+  "aktualisiert": "2026-12-18",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -59,6 +59,10 @@
       "tore": 6
     },
     {
+      "name": "Luis Díaz",
+      "tore": 5
+    },
+    {
       "name": "A. Nusa",
       "tore": 5
     },
@@ -77,10 +81,6 @@
     {
       "name": "S. Marino",
       "tore": 5
-    },
-    {
-      "name": "Luis Díaz",
-      "tore": 4
     },
     {
       "name": "Fabio Silva",
@@ -311,11 +311,11 @@
       "tore": 2
     },
     {
-      "name": "T. Moffi",
+      "name": "B. Conté",
       "tore": 2
     },
     {
-      "name": "B. Conté",
+      "name": "T. Moffi",
       "tore": 2
     },
     {
@@ -475,15 +475,11 @@
       "tore": 1
     },
     {
-      "name": "N. Schlotterbeck",
-      "tore": 1
-    },
-    {
       "name": "Daniel Svensson",
       "tore": 1
     },
     {
-      "name": "J. Quansah",
+      "name": "N. Schlotterbeck",
       "tore": 1
     },
     {
@@ -492,6 +488,10 @@
     },
     {
       "name": "R. Andrich",
+      "tore": 1
+    },
+    {
+      "name": "J. Quansah",
       "tore": 1
     },
     {
@@ -567,11 +567,11 @@
       "tore": 1
     },
     {
-      "name": "A. Grønbæk",
+      "name": "Shafiq Nandja",
       "tore": 1
     },
     {
-      "name": "Shafiq Nandja",
+      "name": "A. Grønbæk",
       "tore": 1
     },
     {
