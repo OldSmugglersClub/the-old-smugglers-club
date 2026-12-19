@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 68,
-  "aktualisiert": "2026-12-18",
+  "datenVersion": 69,
+  "aktualisiert": "2026-12-19",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -83,6 +83,10 @@
       "tore": 5
     },
     {
+      "name": "D. Upamecano",
+      "tore": 4
+    },
+    {
       "name": "Fabio Silva",
       "tore": 4
     },
@@ -121,10 +125,6 @@
     {
       "name": "Francis Onyeka",
       "tore": 4
-    },
-    {
-      "name": "D. Upamecano",
-      "tore": 3
     },
     {
       "name": "R. Reitz",
@@ -311,11 +311,11 @@
       "tore": 2
     },
     {
-      "name": "B. Conté",
+      "name": "T. Moffi",
       "tore": 2
     },
     {
-      "name": "T. Moffi",
+      "name": "B. Conté",
       "tore": 2
     },
     {
@@ -475,11 +475,15 @@
       "tore": 1
     },
     {
+      "name": "N. Schlotterbeck",
+      "tore": 1
+    },
+    {
       "name": "Daniel Svensson",
       "tore": 1
     },
     {
-      "name": "N. Schlotterbeck",
+      "name": "J. Quansah",
       "tore": 1
     },
     {
@@ -488,10 +492,6 @@
     },
     {
       "name": "R. Andrich",
-      "tore": 1
-    },
-    {
-      "name": "J. Quansah",
       "tore": 1
     },
     {
