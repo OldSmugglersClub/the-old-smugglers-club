@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 70,
+  "datenVersion": 71,
   "aktualisiert": "2026-12-19",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -8,7 +8,7 @@
   "torjaeger": [
     {
       "name": "P. Schick",
-      "tore": 13
+      "tore": 14
     },
     {
       "name": "N. Füllkrug",
@@ -27,15 +27,19 @@
       "tore": 8
     },
     {
+      "name": "M. Gregoritsch",
+      "tore": 8
+    },
+    {
+      "name": "C. Nkunku",
+      "tore": 8
+    },
+    {
       "name": "M. Olise",
       "tore": 7
     },
     {
       "name": "S. El Mala",
-      "tore": 7
-    },
-    {
-      "name": "M. Gregoritsch",
       "tore": 7
     },
     {
@@ -48,10 +52,6 @@
     },
     {
       "name": "J. Burkardt",
-      "tore": 6
-    },
-    {
-      "name": "C. Nkunku",
       "tore": 6
     },
     {
@@ -84,6 +84,10 @@
     },
     {
       "name": "Francis Onyeka",
+      "tore": 5
+    },
+    {
+      "name": "A. Moreira",
       "tore": 5
     },
     {
@@ -128,10 +132,6 @@
     },
     {
       "name": "C. Baumgartner",
-      "tore": 4
-    },
-    {
-      "name": "A. Moreira",
       "tore": 4
     },
     {
@@ -311,11 +311,11 @@
       "tore": 2
     },
     {
-      "name": "T. Moffi",
+      "name": "B. Conté",
       "tore": 2
     },
     {
-      "name": "B. Conté",
+      "name": "T. Moffi",
       "tore": 2
     },
     {
@@ -355,6 +355,10 @@
       "tore": 2
     },
     {
+      "name": "M. Pieringer",
+      "tore": 2
+    },
+    {
       "name": "F. Asllani",
       "tore": 2
     },
@@ -383,11 +387,11 @@
       "tore": 2
     },
     {
-      "name": "L. Querfeld",
+      "name": "Emmanuel Latte Lath",
       "tore": 1
     },
     {
-      "name": "Emmanuel Latte Lath",
+      "name": "L. Querfeld",
       "tore": 1
     },
     {
@@ -463,11 +467,11 @@
       "tore": 1
     },
     {
-      "name": "Calvin Brackelmann",
+      "name": "M. Weiser",
       "tore": 1
     },
     {
-      "name": "M. Weiser",
+      "name": "Calvin Brackelmann",
       "tore": 1
     },
     {
@@ -479,15 +483,11 @@
       "tore": 1
     },
     {
-      "name": "N. Schlotterbeck",
-      "tore": 1
-    },
-    {
       "name": "Daniel Svensson",
       "tore": 1
     },
     {
-      "name": "J. Quansah",
+      "name": "N. Schlotterbeck",
       "tore": 1
     },
     {
@@ -496,6 +496,10 @@
     },
     {
       "name": "R. Andrich",
+      "tore": 1
+    },
+    {
+      "name": "J. Quansah",
       "tore": 1
     },
     {
@@ -591,10 +595,6 @@
       "tore": 1
     },
     {
-      "name": "M. Pieringer",
-      "tore": 1
-    },
-    {
       "name": "R. Obermair",
       "tore": 1
     },
@@ -619,11 +619,11 @@
       "tore": 1
     },
     {
-      "name": "Jano ter Horst",
+      "name": "Felix Götze",
       "tore": 1
     },
     {
-      "name": "Felix Götze",
+      "name": "Jano ter Horst",
       "tore": 1
     },
     {
@@ -707,7 +707,23 @@
       "tore": 1
     },
     {
+      "name": "N. Tella",
+      "tore": 1
+    },
+    {
+      "name": "M. Pimpong",
+      "tore": 1
+    },
+    {
+      "name": "A. Claude-Maurice",
+      "tore": 1
+    },
+    {
       "name": "S. Posch",
+      "tore": 1
+    },
+    {
+      "name": "S. Sebulonsen",
       "tore": 1
     }
   ]
