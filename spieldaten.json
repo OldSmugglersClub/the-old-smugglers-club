@@ -6761,7 +6761,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-18T22:42:57.462Z",
+            "stand": "2026-12-19T21:54:03.402Z",
             "abgegeben": 63,
             "nichtAbgegeben": 21,
             "verborgen": 0,
@@ -6780,7 +6780,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-18T22:42:57.462Z"
+          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
         },
         {
           "id": "bl-2026-27-14-119",
@@ -6803,7 +6803,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-19",
           "heimTeamId": "rb-leipzig",
-          "auswaertsTeamId": "dortmund"
+          "auswaertsTeamId": "dortmund",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:54:03.402Z",
+            "abgegeben": 63,
+            "nichtAbgegeben": 21,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 16,
+                "prozent": 25.4
+              },
+              "2": {
+                "anzahl": 27,
+                "prozent": 42.9
+              },
+              "X": {
+                "anzahl": 20,
+                "prozent": 31.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
         },
         {
           "id": "bl-2026-27-14-120",
@@ -6826,7 +6850,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-19",
           "heimTeamId": "leverkusen",
-          "auswaertsTeamId": "frankfurt"
+          "auswaertsTeamId": "frankfurt",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:54:03.402Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 48,
+                "prozent": 77.4
+              },
+              "2": {
+                "anzahl": 5,
+                "prozent": 8.1
+              },
+              "X": {
+                "anzahl": 9,
+                "prozent": 14.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
         },
         {
           "id": "bl-2026-27-14-121",
@@ -6872,7 +6920,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-19",
           "heimTeamId": "augsburg",
-          "auswaertsTeamId": "paderborn"
+          "auswaertsTeamId": "paderborn",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:54:03.402Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 54,
+                "prozent": 87.1
+              },
+              "2": {
+                "anzahl": 2,
+                "prozent": 3.2
+              },
+              "X": {
+                "anzahl": 6,
+                "prozent": 9.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
         },
         {
           "id": "bl-2026-27-14-123",
@@ -6895,7 +6967,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-19",
           "heimTeamId": "mainz-05",
-          "auswaertsTeamId": "koeln"
+          "auswaertsTeamId": "koeln",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:54:03.402Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 20,
+                "prozent": 32.3
+              },
+              "2": {
+                "anzahl": 18,
+                "prozent": 29
+              },
+              "X": {
+                "anzahl": 24,
+                "prozent": 38.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
         },
         {
           "id": "bl-2026-27-14-124",
@@ -6964,7 +7060,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-19",
           "heimTeamId": "elversberg",
-          "auswaertsTeamId": "hamburger-sv"
+          "auswaertsTeamId": "hamburger-sv",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:54:03.402Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 40,
+                "prozent": 64.5
+              },
+              "2": {
+                "anzahl": 11,
+                "prozent": 17.7
+              },
+              "X": {
+                "anzahl": 11,
+                "prozent": 17.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
         },
         {
           "id": "bl-2026-27-15-127",
@@ -7806,14 +7926,14 @@
           "datumVon": "2027-01-30",
           "datumBis": "2027-01-30",
           "datumAnzeige": "30.01.2027",
-          "anstoss": "15:30",
+          "anstoss": "18:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "bayern-muenchen",
           "auswaertsTeamId": "schalke-04"
         },
@@ -7825,18 +7945,18 @@
           "runde": "19. Spieltag",
           "spieltagNummer": 19,
           "spielNummer": 164,
-          "datum": "2027-01-30",
-          "datumVon": "2027-01-30",
-          "datumBis": "2027-01-30",
-          "datumAnzeige": "30.01.2027",
-          "anstoss": "15:30",
+          "datum": "2027-01-31",
+          "datumVon": "2027-01-31",
+          "datumBis": "2027-01-31",
+          "datumAnzeige": "31.01.2027",
+          "anstoss": "17:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "dortmund",
           "auswaertsTeamId": "hoffenheim"
         },
@@ -7894,18 +8014,18 @@
           "runde": "19. Spieltag",
           "spieltagNummer": 19,
           "spielNummer": 167,
-          "datum": "2027-01-30",
-          "datumVon": "2027-01-30",
-          "datumBis": "2027-01-30",
-          "datumAnzeige": "30.01.2027",
-          "anstoss": "15:30",
+          "datum": "2027-01-29",
+          "datumVon": "2027-01-29",
+          "datumBis": "2027-01-29",
+          "datumAnzeige": "29.01.2027",
+          "anstoss": "20:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "augsburg",
           "auswaertsTeamId": "frankfurt"
         },
@@ -7940,10 +8060,10 @@
           "runde": "19. Spieltag",
           "spieltagNummer": 19,
           "spielNummer": 169,
-          "datum": "2027-01-30",
-          "datumVon": "2027-01-30",
-          "datumBis": "2027-01-30",
-          "datumAnzeige": "30.01.2027",
+          "datum": "2027-01-31",
+          "datumVon": "2027-01-31",
+          "datumBis": "2027-01-31",
+          "datumAnzeige": "31.01.2027",
           "anstoss": "15:30",
           "terminBestaetigt": true,
           "heimtore": null,
@@ -7951,7 +8071,7 @@
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "union-berlin",
           "auswaertsTeamId": "leverkusen"
         },
@@ -7963,18 +8083,18 @@
           "runde": "19. Spieltag",
           "spieltagNummer": 19,
           "spielNummer": 170,
-          "datum": "2027-01-30",
-          "datumVon": "2027-01-30",
-          "datumBis": "2027-01-30",
-          "datumAnzeige": "30.01.2027",
-          "anstoss": "15:30",
+          "datum": "2027-01-31",
+          "datumVon": "2027-01-31",
+          "datumBis": "2027-01-31",
+          "datumAnzeige": "31.01.2027",
+          "anstoss": "19:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "koeln",
           "auswaertsTeamId": "stuttgart"
         },
@@ -8009,10 +8129,10 @@
           "runde": "20. Spieltag",
           "spieltagNummer": 20,
           "spielNummer": 172,
-          "datum": "2027-02-06",
-          "datumVon": "2027-02-06",
-          "datumBis": "2027-02-06",
-          "datumAnzeige": "06.02.2027",
+          "datum": "2027-02-07",
+          "datumVon": "2027-02-07",
+          "datumBis": "2027-02-07",
+          "datumAnzeige": "07.02.2027",
           "anstoss": "15:30",
           "terminBestaetigt": true,
           "heimtore": null,
@@ -8020,7 +8140,7 @@
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "bayern-muenchen",
           "auswaertsTeamId": "elversberg"
         },
@@ -8128,14 +8248,14 @@
           "datumVon": "2027-02-06",
           "datumBis": "2027-02-06",
           "datumAnzeige": "06.02.2027",
-          "anstoss": "15:30",
+          "anstoss": "18:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "hamburger-sv",
           "auswaertsTeamId": "rb-leipzig"
         },
@@ -8147,18 +8267,18 @@
           "runde": "20. Spieltag",
           "spieltagNummer": 20,
           "spielNummer": 178,
-          "datum": "2027-02-06",
-          "datumVon": "2027-02-06",
-          "datumBis": "2027-02-06",
-          "datumAnzeige": "06.02.2027",
-          "anstoss": "15:30",
+          "datum": "2027-02-05",
+          "datumVon": "2027-02-05",
+          "datumBis": "2027-02-05",
+          "datumAnzeige": "05.02.2027",
+          "anstoss": "20:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "werder-bremen",
           "auswaertsTeamId": "koeln"
         },
@@ -8193,18 +8313,18 @@
           "runde": "20. Spieltag",
           "spieltagNummer": 20,
           "spielNummer": 180,
-          "datum": "2027-02-06",
-          "datumVon": "2027-02-06",
-          "datumBis": "2027-02-06",
-          "datumAnzeige": "06.02.2027",
-          "anstoss": "15:30",
+          "datum": "2027-02-07",
+          "datumVon": "2027-02-07",
+          "datumBis": "2027-02-07",
+          "datumAnzeige": "07.02.2027",
+          "anstoss": "17:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "paderborn",
           "auswaertsTeamId": "dortmund"
         },
@@ -8285,18 +8405,18 @@
           "runde": "21. Spieltag",
           "spieltagNummer": 21,
           "spielNummer": 184,
-          "datum": "2027-02-13",
-          "datumVon": "2027-02-13",
-          "datumBis": "2027-02-13",
-          "datumAnzeige": "13.02.2027",
-          "anstoss": "15:30",
+          "datum": "2027-02-14",
+          "datumVon": "2027-02-14",
+          "datumBis": "2027-02-14",
+          "datumAnzeige": "14.02.2027",
+          "anstoss": "17:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "freiburg",
           "auswaertsTeamId": "frankfurt"
         },
@@ -8308,10 +8428,10 @@
           "runde": "21. Spieltag",
           "spieltagNummer": 21,
           "spielNummer": 185,
-          "datum": "2027-02-13",
-          "datumVon": "2027-02-13",
-          "datumBis": "2027-02-13",
-          "datumAnzeige": "13.02.2027",
+          "datum": "2027-02-14",
+          "datumVon": "2027-02-14",
+          "datumBis": "2027-02-14",
+          "datumAnzeige": "14.02.2027",
           "anstoss": "15:30",
           "terminBestaetigt": true,
           "heimtore": null,
@@ -8319,7 +8439,7 @@
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "augsburg",
           "auswaertsTeamId": "werder-bremen"
         },
@@ -8381,14 +8501,14 @@
           "datumVon": "2027-02-13",
           "datumBis": "2027-02-13",
           "datumAnzeige": "13.02.2027",
-          "anstoss": "15:30",
+          "anstoss": "18:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "koeln",
           "auswaertsTeamId": "hamburger-sv"
         },
@@ -8400,18 +8520,18 @@
           "runde": "21. Spieltag",
           "spieltagNummer": 21,
           "spielNummer": 189,
-          "datum": "2027-02-13",
-          "datumVon": "2027-02-13",
-          "datumBis": "2027-02-13",
-          "datumAnzeige": "13.02.2027",
-          "anstoss": "15:30",
+          "datum": "2027-02-12",
+          "datumVon": "2027-02-12",
+          "datumBis": "2027-02-12",
+          "datumAnzeige": "12.02.2027",
+          "anstoss": "20:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "elversberg",
           "auswaertsTeamId": "schalke-04"
         },
@@ -8469,18 +8589,18 @@
           "runde": "22. Spieltag",
           "spieltagNummer": 22,
           "spielNummer": 192,
-          "datum": "2027-02-20",
-          "datumVon": "2027-02-20",
-          "datumBis": "2027-02-20",
-          "datumAnzeige": "20.02.2027",
-          "anstoss": "15:30",
+          "datum": "2027-02-21",
+          "datumVon": "2027-02-21",
+          "datumBis": "2027-02-21",
+          "datumAnzeige": "21.02.2027",
+          "anstoss": "19:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "leverkusen",
           "auswaertsTeamId": "mainz-05"
         },
@@ -8496,14 +8616,14 @@
           "datumVon": "2027-02-20",
           "datumBis": "2027-02-20",
           "datumAnzeige": "20.02.2027",
-          "anstoss": "15:30",
+          "anstoss": "18:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "frankfurt",
           "auswaertsTeamId": "rb-leipzig"
         },
@@ -8515,10 +8635,10 @@
           "runde": "22. Spieltag",
           "spieltagNummer": 22,
           "spielNummer": 194,
-          "datum": "2027-02-20",
-          "datumVon": "2027-02-20",
-          "datumBis": "2027-02-20",
-          "datumAnzeige": "20.02.2027",
+          "datum": "2027-02-21",
+          "datumVon": "2027-02-21",
+          "datumBis": "2027-02-21",
+          "datumAnzeige": "21.02.2027",
           "anstoss": "15:30",
           "terminBestaetigt": true,
           "heimtore": null,
@@ -8526,7 +8646,7 @@
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "moenchengladbach",
           "auswaertsTeamId": "koeln"
         },
@@ -8538,18 +8658,18 @@
           "runde": "22. Spieltag",
           "spieltagNummer": 22,
           "spielNummer": 195,
-          "datum": "2027-02-20",
-          "datumVon": "2027-02-20",
-          "datumBis": "2027-02-20",
-          "datumAnzeige": "20.02.2027",
-          "anstoss": "15:30",
+          "datum": "2027-02-21",
+          "datumVon": "2027-02-21",
+          "datumBis": "2027-02-21",
+          "datumAnzeige": "21.02.2027",
+          "anstoss": "17:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "hamburger-sv",
           "auswaertsTeamId": "hoffenheim"
         },
@@ -8584,18 +8704,18 @@
           "runde": "22. Spieltag",
           "spieltagNummer": 22,
           "spielNummer": 197,
-          "datum": "2027-02-20",
-          "datumVon": "2027-02-20",
-          "datumBis": "2027-02-20",
-          "datumAnzeige": "20.02.2027",
-          "anstoss": "15:30",
+          "datum": "2027-02-19",
+          "datumVon": "2027-02-19",
+          "datumBis": "2027-02-19",
+          "datumAnzeige": "19.02.2027",
+          "anstoss": "20:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-07-30",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "schalke-04",
           "auswaertsTeamId": "freiburg"
         },
@@ -17889,6 +18009,6 @@
       ]
     }
   ],
-  "datenVersion": 137,
+  "datenVersion": 139,
   "aktualisiert": "2026-12-19"
 }
