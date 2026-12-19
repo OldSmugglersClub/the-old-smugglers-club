@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 69,
+  "datenVersion": 70,
   "aktualisiert": "2026-12-19",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -15,6 +15,10 @@
       "tore": 11
     },
     {
+      "name": "P. Tietz",
+      "tore": 9
+    },
+    {
       "name": "Younes Ebnoutalib",
       "tore": 8
     },
@@ -23,11 +27,11 @@
       "tore": 8
     },
     {
-      "name": "P. Tietz",
-      "tore": 8
+      "name": "M. Olise",
+      "tore": 7
     },
     {
-      "name": "M. Olise",
+      "name": "S. El Mala",
       "tore": 7
     },
     {
@@ -37,10 +41,6 @@
     {
       "name": "F. Nmecha",
       "tore": 7
-    },
-    {
-      "name": "S. El Mala",
-      "tore": 6
     },
     {
       "name": "Y. Suzuki",
@@ -83,6 +83,10 @@
       "tore": 5
     },
     {
+      "name": "Francis Onyeka",
+      "tore": 5
+    },
+    {
       "name": "D. Upamecano",
       "tore": 4
     },
@@ -111,6 +115,10 @@
       "tore": 4
     },
     {
+      "name": "S. Tigges",
+      "tore": 4
+    },
+    {
       "name": "A. Caci",
       "tore": 4
     },
@@ -123,7 +131,7 @@
       "tore": 4
     },
     {
-      "name": "Francis Onyeka",
+      "name": "A. Moreira",
       "tore": 4
     },
     {
@@ -175,10 +183,6 @@
       "tore": 3
     },
     {
-      "name": "S. Tigges",
-      "tore": 3
-    },
-    {
       "name": "M. Muheim",
       "tore": 3
     },
@@ -188,10 +192,6 @@
     },
     {
       "name": "M. Moore",
-      "tore": 3
-    },
-    {
-      "name": "A. Moreira",
       "tore": 3
     },
     {
@@ -348,6 +348,10 @@
     },
     {
       "name": "Lee Jae-sung",
+      "tore": 2
+    },
+    {
+      "name": "A. Grønbæk",
       "tore": 2
     },
     {
@@ -571,10 +575,6 @@
       "tore": 1
     },
     {
-      "name": "A. Grønbæk",
-      "tore": 1
-    },
-    {
       "name": "N. Futkeu",
       "tore": 1
     },
@@ -704,6 +704,10 @@
     },
     {
       "name": "M. Tillman",
+      "tore": 1
+    },
+    {
+      "name": "S. Posch",
       "tore": 1
     }
   ]
