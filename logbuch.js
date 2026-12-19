@@ -522,11 +522,15 @@ function courseMovementCard(entry){
  const index=logs.findIndex(x=>x?.id===entry?.id);
  if(index<0)return "";
  const current=logs[index],previous=index>0?logs[index-1]:null;
- if(!previous)return `<article class="lb-highlight lb-highlight--movement"><h3>Kursbewegung</h3><p>Kein vorheriger Gesamtstand zum Vergleichen.</p></article>`;
+ const people=arr(ranglistenverlaufDoc?.verlaeufe);
+ const checkpointId="stand-vor-"+current.id;
+ const hasCheckpoint=people.some(person=>arr(person?.punkte).some(p=>p?.auftragId===checkpointId));
+ const beforeId=hasCheckpoint?checkpointId:previous?.id;
+ if(!beforeId)return `<article class="lb-highlight lb-highlight--movement"><h3>Kursbewegung</h3><p>Kein vorheriger Gesamtstand zum Vergleichen.</p></article>`;
  const comparisons=[];
- arr(ranglistenverlaufDoc?.verlaeufe).forEach(person=>{
+ people.forEach(person=>{
    const currentPoint=arr(person?.punkte).find(p=>p?.auftragId===current.id);
-   const previousPoint=arr(person?.punkte).find(p=>p?.auftragId===previous.id);
+   const previousPoint=arr(person?.punkte).find(p=>p?.auftragId===beforeId);
    const now=Number(currentPoint?.platz),before=Number(previousPoint?.platz);
    if(!currentPoint||!previousPoint||!Number.isFinite(now)||!Number.isFinite(before))return;
    comparisons.push({name:person.teilnehmer||person.teilnehmerId,delta:before-now,before,now,
@@ -535,7 +539,7 @@ function courseMovementCard(entry){
  const maxGain=Math.max(0,...comparisons.map(x=>x.delta));
  const maxLoss=Math.min(0,...comparisons.map(x=>x.delta));
  // Alle tatsaechlich Gleichplatzierten ermitteln; rein visuell 3 Namen anzeigen.
- // Die Vergleichs-/Punkteberechnung bleibt gegenueber TEST12 unveraendert.
+ // Expliziter Ausgangsstand hat Vorrang; historische Abschluesse behalten den bisherigen Vergleich.
  const gain=maxGain>0?comparisons.filter(x=>x.delta===maxGain):[];
  const loss=maxLoss<0?comparisons.filter(x=>x.delta===maxLoss):[];
  const side=(label,rows,type)=>{

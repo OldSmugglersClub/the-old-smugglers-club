@@ -43,7 +43,7 @@ function computeEventTeamOverall(db,highscore){
    result[key]=[];continue;
   }
   result[key]=[...totals.values()].map(t=>({...t,averagePoints:Math.round(t.pointsSum/t.memberCount*100)/100,source:'Berechnet aus Einzel-Gesamtwertung'}))
-    .sort((a,b)=>b.averagePoints-a.averagePoints||a.name.localeCompare(b.name,'de'))
+    .sort((a,b)=>b.pointsSum*a.memberCount-a.pointsSum*b.memberCount||a.name.localeCompare(b.name,'de'))
     .map((t,i)=>({...t,rank:i+1}));
  }
  return result;
