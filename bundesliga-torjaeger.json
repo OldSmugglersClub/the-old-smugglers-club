@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 72,
+  "datenVersion": 73,
   "aktualisiert": "2026-12-20",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -387,6 +387,10 @@
       "tore": 2
     },
     {
+      "name": "Hee-Chan Hwang",
+      "tore": 2
+    },
+    {
       "name": "A. Hlozek",
       "tore": 2
     },
@@ -663,11 +667,11 @@
       "tore": 1
     },
     {
-      "name": "F. Chaïbi",
+      "name": "M.Schmetgens",
       "tore": 1
     },
     {
-      "name": "M.Schmetgens",
+      "name": "F. Chaïbi",
       "tore": 1
     },
     {
@@ -680,10 +684,6 @@
     },
     {
       "name": "M. Sylla",
-      "tore": 1
-    },
-    {
-      "name": "Hee-Chan Hwang",
       "tore": 1
     },
     {
@@ -727,11 +727,19 @@
       "tore": 1
     },
     {
+      "name": "V. Lässig",
+      "tore": 1
+    },
+    {
       "name": "Vladimir Coufal",
       "tore": 1
     },
     {
-      "name": "V. Lässig",
+      "name": "T. Kleindienst",
+      "tore": 1
+    },
+    {
+      "name": "Mertcan Ayhan",
       "tore": 1
     }
   ]
