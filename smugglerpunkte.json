@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 41,
-  "aktualisiert": "2026-12-19",
+  "datenVersion": 42,
+  "aktualisiert": "2026-12-20",
   "saison": "2026-27",
   "hinweis": "Kumulative Smugglerwertung; S-Wert aus der offiziellen Kicktipp-Gesamtübersicht (ausgeschiedene Teilnehmer: letzter belegter Gesamtwert).",
-  "berechnetAm": "2026-12-19T15:22:33.367Z",
+  "berechnetAm": "2026-12-20T21:20:23.622Z",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -24153,7 +24153,7 @@
       "teilnehmerId": "andy1304",
       "teilnehmer": "Andy1304",
       "punkte": 29,
-      "spieltagssiege": 1.24,
+      "spieltagssiege": 0.74,
       "exakt": 3,
       "differenz": 2,
       "tendenz": 4
@@ -24603,7 +24603,7 @@
       "teilnehmerId": "oifinger",
       "teilnehmer": "Oifinger",
       "punkte": 17,
-      "spieltagssiege": 1.12,
+      "spieltagssiege": 1.62,
       "exakt": 1,
       "differenz": 2,
       "tendenz": 3

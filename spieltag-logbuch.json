@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 41,
-  "aktualisiert": "2026-12-19T15:22:33.367Z",
+  "datenVersion": 42,
+  "aktualisiert": "2026-12-20T21:20:23.622Z",
   "saison": "2026-27",
   "regelwerk": {
     "kapitaene": "Mindestens vier bestplatzierte Tipper nach tatsächlichen Spieltagspunkten; alle Punktgleichen an der Auswahlgrenze werden gemeinsam angezeigt; Kicktipp-Rangfolge bleibt erhalten.",
@@ -18400,6 +18400,287 @@
             "exakt": 0,
             "differenz": 19,
             "tendenz": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-27__bundesliga__14-spieltag__bl-2026-27-14-118-bl-2026-27-14-119-bl-2026-27-14-120-bl-2026-27-14-121-bl-2026-27-14-122-bl-2026-27-14-123-bl-2026-27-14-124-bl-2026-27-14-125-bl-2026-27-14-126",
+      "bezeichnung": "Bundesliga 14. Spieltag",
+      "wettbewerb": "bundesliga",
+      "runde": "14. Spieltag",
+      "abgeschlossen": true,
+      "spielIds": [
+        "bl-2026-27-14-118",
+        "bl-2026-27-14-120",
+        "bl-2026-27-14-122",
+        "bl-2026-27-14-123",
+        "bl-2026-27-14-126",
+        "bl-2026-27-14-119",
+        "bl-2026-27-14-121",
+        "bl-2026-27-14-124",
+        "bl-2026-27-14-125"
+      ],
+      "kapitaene": [
+        {
+          "teilnehmerId": "oifinger",
+          "teilnehmer": "Oifinger",
+          "punkte": 29,
+          "exakt": 4,
+          "differenz": 1,
+          "tendenz": 3
+        },
+        {
+          "teilnehmerId": "andy1304",
+          "teilnehmer": "Andy1304",
+          "punkte": 26,
+          "exakt": 4,
+          "differenz": 0,
+          "tendenz": 3
+        },
+        {
+          "teilnehmerId": "marius",
+          "teilnehmer": "Marius",
+          "punkte": 25,
+          "exakt": 3,
+          "differenz": 2,
+          "tendenz": 2
+        },
+        {
+          "teilnehmerId": "mythos",
+          "teilnehmer": "Mythos",
+          "punkte": 24,
+          "exakt": 3,
+          "differenz": 1,
+          "tendenz": 3
+        }
+      ],
+      "highlights": [
+        {
+          "typ": "kapitaene",
+          "prioritaet": 100,
+          "anzeigen": true,
+          "daten": {
+            "punkte": 29,
+            "anzahl": 4,
+            "tipper": [
+              {
+                "teilnehmerId": "oifinger",
+                "teilnehmer": "Oifinger",
+                "punkte": 29,
+                "exakt": 4,
+                "differenz": 1,
+                "tendenz": 3
+              },
+              {
+                "teilnehmerId": "andy1304",
+                "teilnehmer": "Andy1304",
+                "punkte": 26,
+                "exakt": 4,
+                "differenz": 0,
+                "tendenz": 3
+              },
+              {
+                "teilnehmerId": "marius",
+                "teilnehmer": "Marius",
+                "punkte": 25,
+                "exakt": 3,
+                "differenz": 2,
+                "tendenz": 2
+              },
+              {
+                "teilnehmerId": "mythos",
+                "teilnehmer": "Mythos",
+                "punkte": 24,
+                "exakt": 3,
+                "differenz": 1,
+                "tendenz": 3
+              }
+            ]
+          }
+        },
+        {
+          "typ": "gegen-den-strom",
+          "prioritaet": 90,
+          "anzeigen": true,
+          "daten": {
+            "spielId": "bl-2026-27-14-126",
+            "heimTeam": "elversberg",
+            "auswaertsTeam": "hamburger-sv",
+            "ergebnis": "1:1",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "tippverteilung": {
+              "1": 40,
+              "2": 11,
+              "X": 11
+            },
+            "exakt": 7,
+            "differenz": 4,
+            "tendenz": 0,
+            "richtigerAusgang": "X",
+            "meistGetippt": {
+              "ausgang": "1",
+              "anzahl": 40
+            },
+            "gegenDenStrom": true,
+            "richtigeTendenz": {
+              "anzahl": 11,
+              "anteil": 17.7,
+              "tipper": [
+                {
+                  "teilnehmerId": "handgottes",
+                  "teilnehmer": "HandGottes",
+                  "tipp": "1:1",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "andy1304",
+                  "teilnehmer": "Andy1304",
+                  "tipp": "1:1",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "wildemoni",
+                  "teilnehmer": "WildeMoni",
+                  "tipp": "2:2",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "luki1887",
+                  "teilnehmer": "Luki1887",
+                  "tipp": "2:2",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "playboymarc88",
+                  "teilnehmer": "PlayBoyMarc88",
+                  "tipp": "1:1",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "oifinger",
+                  "teilnehmer": "Oifinger",
+                  "tipp": "1:1",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "18amfg99",
+                  "teilnehmer": "18AMFG99",
+                  "tipp": "1:1",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "adamj",
+                  "teilnehmer": "AdamJ",
+                  "tipp": "1:1",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "gruber",
+                  "teilnehmer": "gRuBer",
+                  "tipp": "2:2",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "mary-grace",
+                  "teilnehmer": "Mary-Grace",
+                  "tipp": "2:2",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "nurderscf",
+                  "teilnehmer": "NurDerSCF",
+                  "tipp": "1:1",
+                  "exakt": true
+                }
+              ],
+              "exakteTipps": 7
+            }
+          }
+        },
+        {
+          "typ": "volltreffer",
+          "prioritaet": 80,
+          "anzeigen": true,
+          "daten": {
+            "maxExakt": 4,
+            "anzahl": 2,
+            "tipper": [
+              {
+                "teilnehmerId": "oifinger",
+                "teilnehmer": "Oifinger",
+                "exakt": 4
+              },
+              {
+                "teilnehmerId": "andy1304",
+                "teilnehmer": "Andy1304",
+                "exakt": 4
+              }
+            ]
+          }
+        },
+        {
+          "typ": "crewduell",
+          "prioritaet": 70,
+          "anzeigen": true,
+          "daten": {
+            "teams": [
+              {
+                "team": "Old Smugglers Team",
+                "durchschnitt": 13.56,
+                "punktesumme": 244,
+                "mitglieder": 18
+              },
+              {
+                "team": "New Smugglers Team",
+                "durchschnitt": 10.71,
+                "punktesumme": 707,
+                "mitglieder": 66
+              }
+            ],
+            "sieger": "Old Smugglers Team",
+            "differenz": 2.85
+          }
+        },
+        {
+          "typ": "kursbewegung",
+          "prioritaet": 40,
+          "anzeigen": true,
+          "grund": null,
+          "daten": {
+            "gewinner": [
+              {
+                "teilnehmerId": "manuel",
+                "teilnehmer": "Manuel",
+                "vorher": 34,
+                "jetzt": 28,
+                "veraenderung": 6
+              }
+            ],
+            "verlierer": [
+              {
+                "teilnehmerId": "luki1887",
+                "teilnehmer": "Luki1887",
+                "vorher": 25,
+                "jetzt": 30,
+                "veraenderung": -5
+              }
+            ],
+            "maxGewinn": 6,
+            "maxVerlust": -5
+          }
+        },
+        {
+          "typ": "zahlen-aus-der-kombuese",
+          "prioritaet": 30,
+          "anzeigen": true,
+          "daten": {
+            "abgegeben": 562,
+            "nichtAbgegeben": 194,
+            "exakt": 74,
+            "differenz": 79,
+            "tendenz": 172
           }
         }
       ]

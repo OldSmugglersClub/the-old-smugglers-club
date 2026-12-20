@@ -6761,7 +6761,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-19T21:54:03.402Z",
+            "stand": "2026-12-20T21:20:23.622Z",
             "abgegeben": 63,
             "nichtAbgegeben": 21,
             "verborgen": 0,
@@ -6780,7 +6780,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
+          "aktualisiertAm": "2026-12-20T21:20:23.622Z"
         },
         {
           "id": "bl-2026-27-14-119",
@@ -6808,7 +6808,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-19T21:54:03.402Z",
+            "stand": "2026-12-20T21:20:23.622Z",
             "abgegeben": 63,
             "nichtAbgegeben": 21,
             "verborgen": 0,
@@ -6827,7 +6827,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
+          "aktualisiertAm": "2026-12-20T21:20:23.622Z"
         },
         {
           "id": "bl-2026-27-14-120",
@@ -6855,7 +6855,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-19T21:54:03.402Z",
+            "stand": "2026-12-20T21:20:23.622Z",
             "abgegeben": 62,
             "nichtAbgegeben": 22,
             "verborgen": 0,
@@ -6874,7 +6874,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
+          "aktualisiertAm": "2026-12-20T21:20:23.622Z"
         },
         {
           "id": "bl-2026-27-14-121",
@@ -6897,7 +6897,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-20",
           "heimTeamId": "freiburg",
-          "auswaertsTeamId": "stuttgart"
+          "auswaertsTeamId": "stuttgart",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-20T21:20:23.622Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 43,
+                "prozent": 69.4
+              },
+              "2": {
+                "anzahl": 8,
+                "prozent": 12.9
+              },
+              "X": {
+                "anzahl": 11,
+                "prozent": 17.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-20T21:20:23.622Z"
         },
         {
           "id": "bl-2026-27-14-122",
@@ -6925,7 +6949,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-19T21:54:03.402Z",
+            "stand": "2026-12-20T21:20:23.622Z",
             "abgegeben": 62,
             "nichtAbgegeben": 22,
             "verborgen": 0,
@@ -6944,7 +6968,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
+          "aktualisiertAm": "2026-12-20T21:20:23.622Z"
         },
         {
           "id": "bl-2026-27-14-123",
@@ -6972,7 +6996,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-19T21:54:03.402Z",
+            "stand": "2026-12-20T21:20:23.622Z",
             "abgegeben": 62,
             "nichtAbgegeben": 22,
             "verborgen": 0,
@@ -6991,7 +7015,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
+          "aktualisiertAm": "2026-12-20T21:20:23.622Z"
         },
         {
           "id": "bl-2026-27-14-124",
@@ -7014,7 +7038,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-20",
           "heimTeamId": "union-berlin",
-          "auswaertsTeamId": "hoffenheim"
+          "auswaertsTeamId": "hoffenheim",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-20T21:20:23.622Z",
+            "abgegeben": 63,
+            "nichtAbgegeben": 21,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 5,
+                "prozent": 7.9
+              },
+              "2": {
+                "anzahl": 47,
+                "prozent": 74.6
+              },
+              "X": {
+                "anzahl": 11,
+                "prozent": 17.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-20T21:20:23.622Z"
         },
         {
           "id": "bl-2026-27-14-125",
@@ -7030,14 +7078,38 @@
           "datumAnzeige": "20.12.2026",
           "anstoss": "19:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 1,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "schalke-04",
-          "auswaertsTeamId": "moenchengladbach"
+          "auswaertsTeamId": "moenchengladbach",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-20T21:20:23.622Z",
+            "abgegeben": 63,
+            "nichtAbgegeben": 21,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 28,
+                "prozent": 44.4
+              },
+              "2": {
+                "anzahl": 15,
+                "prozent": 23.8
+              },
+              "X": {
+                "anzahl": 20,
+                "prozent": 31.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-20T21:20:23.622Z"
         },
         {
           "id": "bl-2026-27-14-126",
@@ -7065,7 +7137,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-19T21:54:03.402Z",
+            "stand": "2026-12-20T21:20:23.622Z",
             "abgegeben": 62,
             "nichtAbgegeben": 22,
             "verborgen": 0,
@@ -7084,7 +7156,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-19T21:54:03.402Z"
+          "aktualisiertAm": "2026-12-20T21:20:23.622Z"
         },
         {
           "id": "bl-2026-27-15-127",
@@ -18009,6 +18081,6 @@
       ]
     }
   ],
-  "datenVersion": 140,
+  "datenVersion": 141,
   "aktualisiert": "2026-12-20"
 }
