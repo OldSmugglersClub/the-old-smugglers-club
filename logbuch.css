@@ -1389,3 +1389,80 @@ body{overflow-x:hidden}
 .wr-report .lb-highlight{height:auto;max-height:none;min-width:0;overflow-wrap:anywhere}
 .wr-report .lb-names{max-height:none;flex-wrap:wrap}
 .wr-report .lb-name{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+
+/* LIVE 4.9.46 – nur das Regattalogbuch. Jede Rubrik hat ihre eigene Höhe.
+   Keine gemeinsame Rasterzeile mit einer Tabelle oder dem Zurück-Link. */
+#lb-current .wr-report > .lb-highlight-grid {
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:14px;
+}
+#lb-current .wr-report > .lb-highlight-grid > *,
+#lb-current .wr-report .lb-highlight-stack > .lb-highlight {
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  height:auto;
+  flex:none;
+  margin-block:0;
+}
+#lb-current .wr-report .lb-highlight-stack {
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+#lb-current .wr-report .lb-highlight--captains .lb-names,
+#lb-current .wr-report .lb-highlight--bilanz details .lb-names,
+#lb-current .wr-report .lb-highlight--wr-hits .lb-names {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));
+  gap:8px;
+}
+#lb-current .wr-report .lb-highlight--captains .lb-names {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+#lb-current .wr-report .lb-name {
+  box-sizing:border-box;
+  min-width:0;
+  line-height:1.35;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+#lb-current .wr-report details .lb-name {
+  border-radius:8px;
+  padding:9px 12px;
+  font-variant-numeric:tabular-nums;
+}
+#lb-current .wr-report .lb-highlight--form {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:16px;
+  align-items:start;
+}
+#lb-current .wr-report .lb-highlight--form > :not(.lb-form-section) {
+  grid-column:1/-1;
+  margin-top:0;
+  padding-top:0;
+}
+#lb-current .wr-report .lb-form-section {min-width:0;margin:6px 0 12px}
+#lb-current .wr-report .lb-form-row {box-sizing:border-box;min-width:0}
+#lb-current .wr-report .lb-form-stats {white-space:normal;min-width:0}
+#lb-current .wr-report summary {padding:12px 4px;color:#f1cf86}
+#lb-current .wr-report summary:hover {color:#fff0c1}
+#lb-current .wr-report #wr-story:focus {outline:0}
+#lb-current .wr-report #wr-story:focus-visible {outline:1px solid #ad8347;outline-offset:3px;border-radius:11px}
+@media(max-width:940px){
+  #lb-current .wr-report .lb-highlight--form {grid-template-columns:minmax(0,1fr)}
+  #lb-current .wr-report .lb-highlight--captains .lb-names {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  #lb-current .wr-report .lb-highlight--captains .lb-names {grid-template-columns:minmax(0,1fr)}
+  #lb-current .wr-report .lb-highlight--captains .lb-name {min-height:36px;font-size:.95rem}
+  #lb-current .wr-report .lb-form-row {grid-template-columns:1.4rem minmax(0,1fr);gap:2px 6px}
+  #lb-current .wr-report .lb-form-stats {grid-column:2;align-items:flex-start;text-align:left}
+  #lb-current .wr-report .lb-scoreline {gap:4px}
+  #lb-current .wr-report .lb-scoreline > div {min-width:0;padding:8px 2px;overflow-wrap:anywhere}
+  #lb-current .wr-report .lb-galley-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #lb-current .wr-report .lb-galley-grid > div:last-child {grid-column:1/-1}
+}
