@@ -7852,6 +7852,70 @@
   }
 }
 </style>
+<style id="tosmc-desktop-weihnachtsregatta">
+  @media screen and (min-width: 761px) {
+    #aktueller-spieltag .sm-event-row[data-competition="weihnachtsregatta" i] {
+      grid-template-columns: 76px 12.5rem minmax(0, 1fr) minmax(102px, auto);
+    }
+    #aktueller-spieltag .sm-event-row[data-competition="weihnachtsregatta" i] .sm-event-row__competition {
+      max-width: none;
+      white-space: nowrap;
+      overflow-wrap: normal;
+      word-break: normal;
+      hyphens: none;
+    }
+    #highscore .hs-competition-head {
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+    #highscore #hs-competition-label {
+      flex: 1 0 max-content;
+      max-width: 100%;
+      letter-spacing: .025em !important;
+    }
+    #highscore .hs-competition-picker { margin-left: auto; }
+    #highscore .hs-competition-toggle { padding-inline: 6px; }
+    #highscore.highscore-teaser:has(#hs-competition-menu:not([hidden])) {
+      position: relative;
+      overflow: visible !important;
+      z-index: 20;
+    }
+    #highscore .highscore-teaser-grid:has(#hs-competition-menu:not([hidden])) {
+      z-index: 5;
+    }
+    #highscore .highscore-card-matchday:has(#hs-competition-menu:not([hidden])) {
+      position: relative;
+      overflow: visible !important;
+      z-index: 4;
+    }
+    #highscore #hs-competition-menu {
+      width: max-content;
+      min-width: 13.5rem;
+      max-height: 60vh;
+      overflow-y: auto;
+    }
+  }
+  @media screen and (min-width: 761px) and (max-width: 1100px) {
+    #highscore .highscore-card-matchday {
+      grid-template-columns: 32px minmax(0,1fr);
+      gap: 6px;
+      padding-inline: 10px;
+    }
+    #highscore .highscore-card-matchday > .highscore-card-icon { width: 30px; height: 30px; }
+    #highscore .highscore-competition-copy { display: contents; }
+    #highscore .hs-competition-head { grid-column: 1 / -1; grid-row: 1; }
+    #highscore #hs-matchday-name { grid-column: 2; grid-row: 2; min-width: 0; overflow-wrap: anywhere; }
+    #highscore #hs-matchday-winner { grid-column: 1 / -1; grid-row: 3; }
+    #aktueller-spieltag .sm-event-row[data-competition="weihnachtsregatta" i] {
+      grid-template-columns: 55px 11rem minmax(0, 1fr) minmax(102px, auto);
+    }
+    #aktueller-spieltag .sm-event-row[data-competition="weihnachtsregatta" i] .sm-event-row__competition {
+      font-size: .66rem;
+      padding-inline: 3px;
+      letter-spacing: .02em;
+    }
+  }
+</style>
 </head>
 
 <body>
