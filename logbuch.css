@@ -1466,3 +1466,45 @@ body{overflow-x:hidden}
   #lb-current .wr-report .lb-galley-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
   #lb-current .wr-report .lb-galley-grid > div:last-child {grid-column:1/-1}
 }
+
+/* 4.9.47 · Wappen ausschließlich in der Kurzfassung auf der Startseite. */
+.logbook-teaser #logbook-30s .lb-fixture {
+  container-type:inline-size;
+  display:grid;
+  grid-template-columns:22% minmax(0,1fr) 22%;
+  align-items:center;
+  flex:1 1 auto;
+  width:100%;
+  min-width:0;
+}
+.logbook-teaser .lb-fixture > .lb-club-crest {
+  display:block;
+  justify-self:center;
+  width:74%;
+  max-width:110px;
+  height:auto;
+  aspect-ratio:1;
+  object-fit:contain;
+  pointer-events:none;
+  filter:drop-shadow(0 1px 1px rgba(255,230,174,.32)) drop-shadow(0 4px 6px rgba(0,0,0,.4));
+}
+.logbook-teaser .lb-fixture > .logbook-poster-center {padding-inline:3px;overflow-wrap:anywhere}
+.logbook-teaser .lb-fixture > .logbook-30s-story {min-width:0;overflow-wrap:anywhere}
+@container (max-width:480px) {
+  .logbook-teaser .lb-fixture > .logbook-poster-center {display:contents}
+  .logbook-teaser .lb-fixture .logbook-poster-center > * {
+    grid-column:1/-1;
+    text-align:center;
+    padding:4px 9px;
+    min-width:0;
+    overflow-wrap:anywhere;
+  }
+  .logbook-teaser .lb-fixture .logbook-poster-center > .logbook-poster-headline {grid-row:1;padding-top:14px}
+  .logbook-teaser .lb-fixture .logbook-poster-center > .logbook-poster-hero {
+    grid-column:2;grid-row:2;white-space:nowrap;font-size:clamp(1.45rem,12cqi,3.2rem);padding:6px 0;
+  }
+  .logbook-teaser .lb-fixture > .lb-club-crest:first-child {grid-column:1;grid-row:2;width:78%}
+  .logbook-teaser .lb-fixture > .lb-club-crest:last-child {grid-column:3;grid-row:2;width:78%}
+  .logbook-teaser .lb-fixture .logbook-poster-center > :last-child {padding-bottom:14px}
+  .logbook-teaser .lb-fixture > .logbook-30s-story {grid-column:1/-1;grid-row:1}
+}

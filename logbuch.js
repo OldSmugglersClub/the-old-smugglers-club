@@ -145,9 +145,23 @@ function teamDisplayName(id){
  if(team?.name)return String(team.name);
  return key?key.split("-").map(part=>part?part.charAt(0).toUpperCase()+part.slice(1):part).join(" "):"Team offen";
 }
+// Bind both crests to the highlighted fixture, never to the first game of a round.
+function clubPair(ids,content){
+ if(!Array.isArray(ids)||ids.length!==2||!ids[0]||!ids[1]||ids[0]===ids[1])return content;
+ const paths=ids.map(id=>teamById.get(String(id))?.logo);
+ if(!paths.every(path=>typeof path==="string"&&/^(?:\.\/)?assets\/team-logos\/original\/[^/?#]+\.(?:png|svg|webp|jpe?g)$/i.test(path)))return content;
+ const crest=i=>`<img class="lb-club-crest" width="100" height="100" alt="" aria-hidden="true" decoding="async" src="${esc(paths[i])}">`;
+ return `<div class="lb-fixture">${crest(0)}${content}${crest(1)}</div>`;
+}
+function handleCrestError(event){
+ const image=event.target;
+ if(!image?.classList?.contains("lb-club-crest"))return;
+ const pair=image.closest(".lb-fixture");
+ if(pair)pair.replaceWith(pair.children[1]);
+}
 function storyFromEntry(entry,selected=selectedStoryCase(entry)){
  if(entry?.abgeschlossen!==true)return null;
- if(selected)return {kicker:selected.headline,title:selected.match?teaserNames(selected).join(" gegen ")+" · "+selected.hero:selected.hero,text:selected.proof};
+ if(selected)return {match:selected.match,kicker:selected.headline,title:selected.match?teaserNames(selected).join(" gegen ")+" · "+selected.hero:selected.hero,text:selected.proof};
  const h=highlight(entry,"kapitaene");
  if(!h)return null;
  const result=captainResult(entry,h.daten||{}),n=result.winners.length;
@@ -160,7 +174,7 @@ function thirtySecondsCompletedHtml(entry,withPreviousLabel=false){
  const story=storyFromEntry(entry);
  if(!stats.length&&!story)return '<div class="logbook-30s-empty">Für diesen Spieltag liegen noch keine freigegebenen Kurzmeldungen vor.</div>';
  const previous=withPreviousLabel?'<div class="logbook-30s-previous-label"><span class="logbook-kicker">Zuletzt abgeschlossen</span></div>':'';
- return `${previous}<div class="logbook-30s-head"><span class="logbook-kicker">${formatThirtySecondsKicker(entry.bezeichnung||entry.runde||"Letzter Spieltag")}</span></div>${stats.length?`<div class="logbook-30s-stats">${stats.map(stat=>`<article class="logbook-30s-stat"><span>${esc(stat.label)}</span><strong>${Number(stat.value).toLocaleString("de-DE")}</strong><small>${esc(stat.copy)}</small></article>`).join("")}</div>`:""}${story?`<article class="logbook-30s-story"><span>${esc(story.kicker||"Die Geschichte des Spieltags")}</span><strong>${esc(story.title)}</strong><p>${esc(story.text)}</p></article>`:""}`;
+ return `${previous}<div class="logbook-30s-head"><span class="logbook-kicker">${formatThirtySecondsKicker(entry.bezeichnung||entry.runde||"Letzter Spieltag")}</span></div>${stats.length?`<div class="logbook-30s-stats">${stats.map(stat=>`<article class="logbook-30s-stat"><span>${esc(stat.label)}</span><strong>${Number(stat.value).toLocaleString("de-DE")}</strong><small>${esc(stat.copy)}</small></article>`).join("")}</div>`:""}${story?clubPair(story.match,`<article class="logbook-30s-story"><span>${esc(story.kicker||"Die Geschichte des Spieltags")}</span><strong>${esc(story.title)}</strong><p>${esc(story.text)}</p></article>`):""}`;
 }
 // TEST2v2: zwei durchgaengige Spieltags-Rueckblickbloecke, bezogen auf die Spieltermine.
 // Dienstag-Donnerstag = europaeische Spielwoche, Freitag-Montag = verlaengertes Wochenende.
@@ -226,7 +240,7 @@ function weekendCardsHtml(entries){
   const rawCompetition=keepSpieltag(entry.bezeichnung||entry.runde||entry.wettbewerb||"Spieltag");
   // Nur unmittelbar doppelt vorhandene Wettbewerbsbezeichnungen entfernen.
   const competition=esc(rawCompetition.replace(/^(Piratenkodex)\s+\1(?=\s|$)/i,"$1"));
-  return `<article class="logbook-weekend-card logbook-weekend-card--${theme}"><div class="logbook-poster-top"><span class="logbook-poster-competition">${competition}</span><span class="logbook-poster-symbol" aria-hidden="true">✦</span></div><div class="logbook-poster-center"><span class="logbook-poster-headline">${headline}</span><strong class="logbook-poster-hero">${hero}</strong>${detail}</div><a class="logbook-weekend-link" href="${link}" aria-label="Rückblick öffnen: ${competition}">Geschichte entdecken <span aria-hidden="true">›</span></a></article>`;
+  return `<article class="logbook-weekend-card logbook-weekend-card--${theme}"><div class="logbook-poster-top"><span class="logbook-poster-competition">${competition}</span><span class="logbook-poster-symbol" aria-hidden="true">✦</span></div>${clubPair(selected?.match,`<div class="logbook-poster-center"><span class="logbook-poster-headline">${headline}</span><strong class="logbook-poster-hero">${hero}</strong>${detail}</div>`)}<a class="logbook-weekend-link" href="${link}" aria-label="Rückblick öffnen: ${competition}">Geschichte entdecken <span aria-hidden="true">›</span></a></article>`;
  }).join("");
  const gridClass=uniq.length===1?" logbook-weekend-grid--single":uniq.length===2?" logbook-weekend-grid--double":"";
  const hint=uniq.length>1?'<p class="logbook-block-swipe-hint">Weitere Wettbewerbe: Karten seitlich wischen</p>':"";
@@ -798,8 +812,8 @@ function wrTeaser(){
  host.innerHTML=`<div class="logbook-weekend-title">Weihnachtsregatta · ${final?"Finale":stories.length+" von 5 Spielen"}</div>
  <div class="logbook-weekend-grid logbook-weekend-grid--single"><article class="logbook-weekend-card">
  <div class="logbook-poster-top"><span class="logbook-poster-competition">${esc(s.g.datumAnzeige||s.g.datum)} · ${esc(s.match)}</span><span class="logbook-poster-symbol" aria-hidden="true">✦</span></div>
- <div class="logbook-poster-center"><span class="logbook-poster-headline">${s.title}</span><strong class="logbook-poster-hero">${s.score}</strong>
- <div class="logbook-poster-proof"><strong>${s.right} von ${s.d.abgegeben}</strong> Tipps mit richtiger Tendenz</div></div>
+ ${clubPair([s.g.heimTeamId,s.g.auswaertsTeamId],`<div class="logbook-poster-center"><span class="logbook-poster-headline">${s.title}</span><strong class="logbook-poster-hero">${s.score}</strong>
+ <div class="logbook-poster-proof"><strong>${s.right} von ${s.d.abgegeben}</strong> Tipps mit richtiger Tendenz</div></div>`)}
  <a class="logbook-weekend-link" href="${url}&amp;spiel=${encodeURIComponent(s.g.id)}#wr-story">Geschichte entdecken <span aria-hidden="true">›</span></a></article></div>`;
 }
 const wrNames=(people,info)=>'<div class="lb-names">'+people.map(r=>'<span class="lb-name">'+esc(r.name)+' · '+esc(info(r))+'</span>').join("")+'</div>';
@@ -868,6 +882,7 @@ function wrFull(host){
 
 async function init(){
  setupHeroNavigation();
+ $("#logbook-30s")?.addEventListener("error",handleCrestError,true);
  try{
    const [logDoc,view,matchdays,games,spieltagpunkte,teams,ranglistenverlauf,tipps]=await Promise.all([
      fetchJson("./spieltag-logbuch.json"),fetchJson("./website-view.json"),fetchJson("./tippspieltage.json"),fetchJson("./spieldaten.json"),fetchJson("./spieltagpunkte.json"),fetchJson("./teams.json"),fetchJson("./ranglistenverlauf.json"),fetchJson("./tipps.json")
