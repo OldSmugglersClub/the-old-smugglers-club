@@ -1381,9 +1381,11 @@ body{overflow-x:hidden}
   text-shadow:0 1px 3px rgba(0,0,0,.8);
 }
 
-#wr-log{margin:1rem auto;min-width:0;max-width:100%}
-#wr-log summary{display:list-item;cursor:pointer;color:#efc37a;padding:.7rem;text-align:center;list-style-position:inside}
-#wr-log summary:focus-visible{outline:2px solid currentColor}
-#wr-log .logbook-weekend-grid{display:grid;grid-template-columns:minmax(0,1fr);max-width:38rem;margin:auto;gap:.8rem}
-#wr-log .logbook-weekend-card{min-height:0;height:auto}
-#wr-log .logbook-poster-competition{white-space:normal;overflow-wrap:anywhere}
+
+.wr-report summary{display:list-item;cursor:pointer;padding:.85rem;color:#f3ce88;line-height:1.45;overflow-wrap:anywhere}
+.wr-report details{border-top:1px solid rgba(207,151,54,.36);margin-block:.5rem;min-width:0}
+.wr-report summary:focus-visible{outline:2px solid currentColor}
+.wr-report #wr-story{scroll-margin-top:6rem;margin-block:1rem}
+.wr-report .lb-highlight{height:auto;max-height:none;min-width:0;overflow-wrap:anywhere}
+.wr-report .lb-names{max-height:none;flex-wrap:wrap}
+.wr-report .lb-name{max-width:100%;white-space:normal;overflow-wrap:anywhere}
