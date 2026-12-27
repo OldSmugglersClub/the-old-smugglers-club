@@ -240,7 +240,7 @@ function weekendCardsHtml(entries){
   const rawCompetition=keepSpieltag(entry.bezeichnung||entry.runde||entry.wettbewerb||"Spieltag");
   // Nur unmittelbar doppelt vorhandene Wettbewerbsbezeichnungen entfernen.
   const competition=esc(rawCompetition.replace(/^(Piratenkodex)\s+\1(?=\s|$)/i,"$1"));
-  return `<article class="logbook-weekend-card logbook-weekend-card--${theme}"><div class="logbook-poster-top"><span class="logbook-poster-competition">${competition}</span><span class="logbook-poster-symbol" aria-hidden="true">✦</span></div>${clubPair(selected?.match,`<div class="logbook-poster-center"><span class="logbook-poster-headline">${headline}</span><strong class="logbook-poster-hero">${hero}</strong>${detail}</div>`)}<a class="logbook-weekend-link" href="${link}" aria-label="Rückblick öffnen: ${competition}">Geschichte entdecken <span aria-hidden="true">›</span></a></article>`;
+  return `<article class="logbook-weekend-card logbook-weekend-card--${theme}"><div class="logbook-poster-top"><span class="logbook-poster-competition">${competition}</span><span class="logbook-poster-symbol" aria-hidden="true">✦</span></div>${clubPair(selected?.match,`<div class="logbook-poster-center"><span class="logbook-poster-headline">${headline}</span><strong class="logbook-poster-hero">${hero}</strong>${detail}</div>`)}<a class="logbook-weekend-link" href="${link}" aria-label="Die Geschichte dahinter – ${competition}">Die Geschichte dahinter <span aria-hidden="true">›</span></a></article>`;
  }).join("");
  const gridClass=uniq.length===1?" logbook-weekend-grid--single":uniq.length===2?" logbook-weekend-grid--double":"";
  const hint=uniq.length>1?'<p class="logbook-block-swipe-hint">Weitere Wettbewerbe: Karten seitlich wischen</p>':"";
@@ -814,7 +814,7 @@ function wrTeaser(){
  <div class="logbook-poster-top"><span class="logbook-poster-competition">${esc(s.g.datumAnzeige||s.g.datum)} · ${esc(s.match)}</span><span class="logbook-poster-symbol" aria-hidden="true">✦</span></div>
  ${clubPair([s.g.heimTeamId,s.g.auswaertsTeamId],`<div class="logbook-poster-center"><span class="logbook-poster-headline">${s.title}</span><strong class="logbook-poster-hero">${s.score}</strong>
  <div class="logbook-poster-proof"><strong>${s.right} von ${s.d.abgegeben}</strong> Tipps mit richtiger Tendenz</div></div>`)}
- <a class="logbook-weekend-link" href="${url}&amp;spiel=${encodeURIComponent(s.g.id)}#wr-story">Geschichte entdecken <span aria-hidden="true">›</span></a></article></div>`;
+ <a class="logbook-weekend-link" href="${url}&amp;spiel=${encodeURIComponent(s.g.id)}#wr-story">Die Geschichte dahinter <span aria-hidden="true">›</span></a></article></div>`;
 }
 const wrNames=(people,info)=>'<div class="lb-names">'+people.map(r=>'<span class="lb-name">'+esc(r.name)+' · '+esc(info(r))+'</span>').join("")+'</div>';
 function wrStory(s){
