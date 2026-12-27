@@ -11534,16 +11534,40 @@
           "datumAnzeige": "27.12.2026",
           "anstoss": "17:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 0,
+          "status": "beendet",
           "sonderwertungen": [
             "weihnachtsregatta"
           ],
           "notiz": "Smugglers Weihnachtsregatta",
           "quelleStand": "2026-07-30",
           "heimTeamId": "manchester-united",
-          "auswaertsTeamId": "nottingham-forest"
+          "auswaertsTeamId": "nottingham-forest",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-27T20:55:12.680Z",
+            "abgegeben": 57,
+            "nichtAbgegeben": 28,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 37,
+                "prozent": 64.9
+              },
+              "2": {
+                "anzahl": 10,
+                "prozent": 17.5
+              },
+              "X": {
+                "anzahl": 10,
+                "prozent": 17.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-27T20:55:12.680Z"
         },
         {
           "id": "wr-2026-27-02",
@@ -18081,6 +18105,6 @@
       ]
     }
   ],
-  "datenVersion": 141,
-  "aktualisiert": "2026-12-20"
+  "datenVersion": 142,
+  "aktualisiert": "2026-12-27"
 }

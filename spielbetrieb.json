@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "datenVersion": 81,
-  "aktualisiertAm": "2026-12-20T21:20:23.622Z",
+  "datenVersion": 82,
+  "aktualisiertAm": "2026-12-27T20:55:12.680Z",
   "aktiveSaison": "2026-27",
-  "quelle": "TOSMC-Admin 7.1.14",
+  "quelle": "TOSMC-Admin 7.1.14 Zwischenstand",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -2224,6 +2224,25 @@
           "importiertAm": "2026-12-20",
           "punkte": 28,
           "position": 80,
+          "quelle": "Kicktipp-Mitgliederexport",
+          "teamId": "new-smugglers"
+        }
+      },
+      {
+        "id": "mbappe",
+        "name": "Mbappé",
+        "team": "New Smugglers Team",
+        "aktiv": true,
+        "mitgliedSeit": "2026-12-26T19:41:08+00:00",
+        "sprache": "de",
+        "profil": {
+          "anzeigename": "Mbappé",
+          "notiz": null
+        },
+        "kicktipp": {
+          "importiertAm": "2026-12-27",
+          "punkte": 0,
+          "position": 84,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -13763,16 +13782,40 @@
             "datumAnzeige": "27.12.2026",
             "anstoss": "17:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 0,
+            "status": "beendet",
             "sonderwertungen": [
               "weihnachtsregatta"
             ],
             "notiz": "Smugglers Weihnachtsregatta",
             "quelleStand": "2026-07-30",
             "heimTeamId": "manchester-united",
-            "auswaertsTeamId": "nottingham-forest"
+            "auswaertsTeamId": "nottingham-forest",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-27T20:55:12.680Z",
+              "abgegeben": 57,
+              "nichtAbgegeben": 28,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 37,
+                  "prozent": 64.9
+                },
+                "2": {
+                  "anzahl": 10,
+                  "prozent": 17.5
+                },
+                "X": {
+                  "anzahl": 10,
+                  "prozent": 17.5
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-27T20:55:12.680Z"
           },
           {
             "id": "wr-2026-27-02",
@@ -1186676,6 +1186719,166 @@
             "tippImporte": []
           }
         ]
+      },
+      {
+        "id": "2026-27__weihnachtsregatta__smugglers-weihnachtsregatta__wr-2026-27-01-wr-2026-27-02-wr-2026-27-03-wr-2026-27-04-wr-2026-27-05",
+        "fachlicheId": "2026-27__weihnachtsregatta__smugglers-weihnachtsregatta__wr-2026-27-01-wr-2026-27-02-wr-2026-27-03-wr-2026-27-04-wr-2026-27-05",
+        "saison": "2026-27",
+        "wertung": "weihnachtsregatta",
+        "label": "Weihnachtsregatta",
+        "runde": "Smugglers Weihnachtsregatta",
+        "erstelltAm": "2026-12-27T20:54:26.654Z",
+        "aktualisiertAm": "2026-12-27T20:55:12.896Z",
+        "spiele": [
+          {
+            "id": "wr-2026-27-01",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2026-12-27",
+            "datumVon": "2026-12-27",
+            "datumBis": "2026-12-27",
+            "datumAnzeige": "27.12.2026",
+            "anstoss": "17:30",
+            "terminBestaetigt": true,
+            "heimtore": 2,
+            "auswaertstore": 0,
+            "status": "beendet",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "manchester-united",
+            "auswaertsTeamId": "nottingham-forest",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "wr-2026-27-02",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2026-12-29",
+            "datumVon": "2026-12-29",
+            "datumBis": "2026-12-29",
+            "datumAnzeige": "29.12.2026",
+            "anstoss": "21:45",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "benfica-lissabon",
+            "auswaertsTeamId": "sporting-lissabon",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "wr-2026-27-03",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2026-12-30",
+            "datumVon": "2026-12-30",
+            "datumBis": "2026-12-30",
+            "datumAnzeige": "30.12.2026",
+            "anstoss": "21:15",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "aston-villa",
+            "auswaertsTeamId": "fc-liverpool",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "wr-2026-27-04",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2027-01-03",
+            "datumVon": "2027-01-03",
+            "datumBis": "2027-01-03",
+            "datumAnzeige": "03.01.2027",
+            "anstoss": "17:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "manchester-city",
+            "auswaertsTeamId": "tottenham-hotspur",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "wr-2026-27-05",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2027-01-03",
+            "datumVon": "2027-01-03",
+            "datumBis": "2027-01-03",
+            "datumAnzeige": "03.01.2027",
+            "anstoss": "20:45",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "fc-bologna",
+            "auswaertsTeamId": "juventus-turin",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          }
+        ],
+        "tippImportHistorie": [],
+        "status": "teilweise",
+        "statusErmitteltAm": "2026-12-27T20:54:26.654Z"
       }
     ]
   },
