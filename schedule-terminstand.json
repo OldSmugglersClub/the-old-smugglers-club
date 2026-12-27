@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:47:36.458Z",
+  "updatedAt": "2026-12-27T22:13:34.274Z",
   "entries": {
     "sma-2026-27-auftakt-001": {
       "datum": "2026-08-09",
@@ -439,7 +439,7 @@
       "datumVon": "2026-12-27",
       "datumBis": "2026-12-27",
       "anstoss": "17:30",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-07-30"
     },
