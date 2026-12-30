@@ -6,7 +6,13 @@
   <title>Highscore | The Old Smugglers Club</title>
   <link rel="stylesheet" href="./wettbewerb.css"><link rel="stylesheet" href="./highscore.css?v=4.9.41"><link rel="stylesheet" href="./accessibility-v33.css"><link rel="stylesheet" href="./legal.css">
   <link rel="stylesheet" href="./site-navigation.css?v=4.9.2-HF12-HF85">
-</head>
+<style>
+ #game-picker:not([hidden]){display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.55rem 1rem;margin:1rem 0 0;padding:1rem;background:#1f120b;border:1px solid #99733b;border-radius:12px;color:#f5d399}
+ #game-selection{box-sizing:border-box;min-width:0;width:100%;padding:.65rem;background:#321f11;color:#ffe5ad;border:1px solid #bf985c;border-radius:8px;font:inherit;font-weight:bold}
+ #game-selection:focus-visible{outline:2px solid #ffdc84;outline-offset:3px}
+ #game-info{grid-column:1/-1;color:#e5ca9e;line-height:1.4}
+ @media(max-width:680px){#game-picker:not([hidden]){grid-template-columns:minmax(0,1fr);padding:.75rem}#game-selection{font-size:16px}}
+ </style></head>
 <body>
 <a class="hs-skip-link" href="#highscore-content">Direkt zum Highscore-Inhalt</a>
 <main class="hs-page" id="highscore-content">
@@ -24,6 +30,7 @@
     <div class="hs-panel-head"><div><div class="hs-eyebrow">Bereich auswählen</div><h2>Wettbewerb</h2><p class="hs-status">Die offizielle Rangfolge aus den Kicktipp-Dateien bleibt maßgeblich.</p></div></div>
     <nav class="hs-competition-tabs" id="competition-tabs" aria-label="Wettbewerbe"></nav>
     <nav class="hs-view-tabs" id="view-tabs" aria-label="Auswertung"></nav>
+    <div id="game-picker" hidden><label for="game-selection"><strong>Begegnung</strong></label><select id="game-selection" aria-describedby="game-info"></select><small id="game-info"></small></div>
   </section>
 
   <div class="hs-system-status is-loading" id="hs-system-status" role="status" aria-live="polite"><strong>Highscore wird geladen</strong><span>Die aktuellen Ranglisten werden vorbereitet.</span></div>
@@ -47,7 +54,8 @@
 <footer class="legal-footer" aria-label="Rechtliche Hinweise"><div class="legal-footer__inner"><span>© 2026 The Old Smugglers Club</span><nav class="legal-footer__links"><a href="./impressum.html">Impressum</a><a href="./datenschutz.html">Datenschutz</a>
       <a href="./nutzungsrechte.html">Nutzungsrechte</a><span id="legal-version">Version wird geladen</span></nav></div></footer>
 <script src="./highscore-data-adapter.js"></script>
-<script src="./highscore.js?v=4.9.39-TEAM40-LIVE"></script>
+<script src="./teamspiele.js?v=4.9.50-LIVE"></script>
+<script src="./highscore.js?v=4.9.50-LIVE"></script>
 
 <script>
 (function(){
