@@ -216,7 +216,7 @@ function weekendCardsHtml(entries){
  const title=`<span class="logbook-weekend-label">${esc(blockLabel)}</span><span class="logbook-weekend-divider" aria-hidden="true"> · </span><span class="logbook-weekend-dates">${esc(blockDates)}</span>`;
  const cards=uniq.map(entry=>{
   const selected=selectedStoryCase(entry);
-  const link=`./logbuch.html?logbuchId=${encodeURIComponent(entry.id)}`;
+  const link=`./logbuch.html?ansicht=geschichte&amp;logbuchId=${encodeURIComponent(entry.id)}`;
   let hero="✓",headline="Spieltagsrückblick",detail="",theme=validSmelledHighlight(entry)||highlight(entry,"gegen-den-strom")?"sensation":highlight(entry,"kapitaene")?"captains":"story";
   if(selected){
    hero=esc(selected.hero);headline=esc(selected.headline);
@@ -764,13 +764,15 @@ function buildPending(view,matchdayDoc,gameDoc,logs){
 // Anzeigeadapter. Keine Schreibzugriffe und keine vorzeitige Finalisierung.
 let regatta=null;
 const wrId="wr-2026-27";
-function prepareRegatta(view,days){
+function prepareRegatta(view,days,kind="weihnachtsregatta"){
+ const total=kind==="relegation"?4:5;
+ const specialId=kind==="relegation"?"rel-2026-27":wrId;
  const season=arr(days?.saisons).find(s=>s.id==="2026-27");
- const ids=arr(season?.tippspieltage).find(t=>t.typ==="weihnachtsregatta")?.spielIds;
- if(!Array.isArray(ids)||ids.length!==5||new Set(ids).size!==5)return null;
+ const ids=arr(season?.tippspieltage).find(t=>t.typ===kind)?.spielIds;
+ if(!Array.isArray(ids)||ids.length!==total||new Set(ids).size!==total)return null;
  const logs=arr(data.logbuecher);
  const final=logs.find(e=>e.abgeschlossen===true&&ids.every(id=>arr(e.spielIds).includes(id)));
- const comp=view?.highscore?.wettbewerbe?.weihnachtsregatta;
+ const comp=view?.highscore?.wettbewerbe?.[kind];
  const run=comp?.runningMatchday;
  const n=final?ids.length:(view?.saison===season.id&&run?.active&&run.total===ids.length?run.completed:0);
  if(!Number.isInteger(n)||n<1||n>ids.length)return null;
@@ -791,35 +793,37 @@ function prepareRegatta(view,days){
   const line=side===0?"Das Duell endete unentschieden.":(side>0?home:away)+(Math.min(g.heimtore,g.auswaertstore)===0?" gewann zu null.":" setzte sich durch.");
   return {g,d,votes,right,title,score,line,match:home+" – "+away};
  });
- const entry=final||{id:wrId,wettbewerb:"weihnachtsregatta",runde:"Weihnachtsregatta · "+n+" von 5 Spielen",spielIds:games.map(g=>g.id),abgeschlossen:false};
+ const entry=final||{id:specialId,wettbewerb:kind,runde:labelType(kind)+" · "+n+" von "+total+" Spielen",spielIds:games.map(g=>g.id),abgeschlossen:false};
  // Spieltermine sind Ortszeit Berlin, unabhängig von der Zeitzone des Browsers.
  const stamp=g=>gameStart(g)?g.datum+" "+g.anstoss:"";
  const now=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).format(new Date());
  const last=stamp(games.at(-1)), all=[...gameById.values()];
- const resumed=activeMatchdays(days).some(md=>md.typ!=="weihnachtsregatta"&&
+ const resumed=activeMatchdays(days).some(md=>md.typ!==kind&&
   resolveGames(md,all).some(g=>stamp(g)>last&&stamp(g)<=now));
  const active=view.saison===season.id&&(!final||logs.at(-1)===final)&&!resumed;
- return {entry,final,active,stories,rows,comp,view,season};
+ return {kind,total,specialId,entry,final,active,stories,rows,comp,view,season};
 }
-function wrTeaser(){
+let relegation=null;
+function wrTeaser(special){
  const host=$("#logbook-30s"),action=$(".logbook-teaser-action a");
- if(!host||!action||!regatta?.active)return;
- const {stories,final}=regatta, s=stories.at(-1);
- const url="./logbuch.html?logbuchId="+wrId;
+ if(!host||!action||!special?.active)return;
+ const {stories,final}=special, s=stories.at(-1);
+ const url="./logbuch.html?ansicht=geschichte&amp;logbuchId="+special.specialId;
+ const label=special===relegation?"Relegation":"Weihnachtsregatta";
  const heading=$("#logbook-30s-title");
- if(heading)heading.textContent="Geschichten der Weihnachtsregatta";
- action.href=url;
- host.innerHTML=`<div class="logbook-weekend-title">Weihnachtsregatta · ${final?"Finale":stories.length+" von 5 Spielen"}</div>
+ if(heading)heading.textContent="Geschichten der "+label;
+ action.href="./logbuch.html";
+ host.innerHTML=`<div class="logbook-weekend-title">${label} · ${final?"Finale":stories.length+" von "+special.total+" Spielen"}</div>
  <div class="logbook-weekend-grid logbook-weekend-grid--single"><article class="logbook-weekend-card">
  <div class="logbook-poster-top"><span class="logbook-poster-competition">${esc(s.g.datumAnzeige||s.g.datum)} · ${esc(s.match)}</span><span class="logbook-poster-symbol" aria-hidden="true">✦</span></div>
  ${clubPair([s.g.heimTeamId,s.g.auswaertsTeamId],`<div class="logbook-poster-center"><span class="logbook-poster-headline">${s.title}</span><strong class="logbook-poster-hero">${s.score}</strong>
  <div class="logbook-poster-proof"><strong>${s.right} von ${s.d.abgegeben}</strong> Tipps mit richtiger Tendenz</div></div>`)}
- <a class="logbook-weekend-link" href="${url}&amp;spiel=${encodeURIComponent(s.g.id)}#wr-story">Die Geschichte dahinter <span aria-hidden="true">›</span></a></article></div>`;
+ <a class="logbook-weekend-link" href="${url}&amp;spiel=${encodeURIComponent(s.g.id)}">Die Geschichte dahinter <span aria-hidden="true">›</span></a></article></div>`;
 }
 const wrNames=(people,info)=>'<div class="lb-names">'+people.map(r=>'<span class="lb-name">'+esc(r.name)+' · '+esc(info(r))+'</span>').join("")+'</div>';
-function wrStory(s){
+function wrStory(s,special=regatta){
  const {g,d,votes,right,score,match,title,line}=s;
- const {stories,rows,final}=regatta;
+ const {stories,rows,final}=special;
  const first=!final&&stories.length===1;
  const tips=arr(tippsDoc?.tipps).filter(t=>t.spielId===g.id&&t.status==="abgegeben");
  const exact=first?rows.filter(r=>r.exactHits===1).map(r=>r.name):
@@ -880,6 +884,82 @@ function wrFull(host){
  if(selected&&location.hash==="#wr-story")$("#wr-story")?.focus();
 }
 
+function matchReport(s,x){
+ const {stories,rows,comp}=x, i=stories.indexOf(s), n=i+1;
+ const old=window.TOSMCGameSnapshot;
+ const legacy=old?.id===x.kind&&old.season===x.season.id&&old.games.length===stories.length&&
+ stories.every(t=>old.games.some(g=>g.id===t.g.id&&g.score===t.score.replaceAll(" ","")));
+ const source=comp.playersByGame??(legacy?old.playersByGame:null);
+ const games=stories.map(t=>arr(comp.gameTeams??(legacy?old.games:[])).find(g=>g.id===t.g.id&&g.score===t.score.replaceAll(" ","")));
+ const fallback=()=>wrStory(s,x);
+ if(!source||!rows.length||new Set(rows.map(r=>r.participantId)).size!==rows.length)return fallback();
+ const sets=stories.map(t=>new Map(arr(source[t.g.id]).map(r=>[r.participantId,r.points])));
+ if(sets.some((m,k)=>m.size!==rows.length||source[stories[k].g.id].length!==rows.length||
+ [...m.values()].filter(v=>v>0).length!==stories[k].right))return fallback();
+ const people=rows.map(r=>({name:r.name,id:r.participantId,total:r.points,p:sets.map(m=>m.get(r.participantId))}));
+ const sum=a=>a.reduce((v,w)=>v+w,0);
+ if(people.some(r=>!r.name||r.p.some(v=>![0,2,3,5].includes(v))||sum(r.p)!==r.total))return fallback();
+ const card=(title,body,cls="story")=>'<article class="lb-highlight lb-highlight--'+cls+'" style="min-width:0;overflow-wrap:anywhere"><h3>'+esc(title)+'</h3>'+body+'</article>';
+ const names=a=>a.map(r=>esc(r.name)).join(", ");
+ const rank=k=>{
+   const a=people.map(r=>({...r,pts:sum(r.p.slice(0,k))})).sort((a,b)=>b.pts-a.pts||a.name.localeCompare(b.name,"de"));
+   a.forEach((r,j)=>r.pos=j&&a[j-1].pts===r.pts?a[j-1].pos:j+1);return a;
+ };
+ const now=rank(n),prev=rank(i),best=Math.max(...people.map(r=>r.p[i]));
+ const winners=people.filter(r=>r.p[i]===best), hits=v=>people.filter(r=>r.p[i]===v).length;
+ const exact=hits(5),perfect=people.filter(r=>r.p.slice(0,n).every(v=>v===5));
+ const opposition=s.right>0&&s.right<Math.max(...s.votes);
+ const headline=n>1&&perfect.length?"Die perfekte Serie":exact===1?"Der einsame Volltreffer":!exact?"Leere Schatztruhe":opposition?"Gegen den Strom":exact+" Volltreffer";
+ const lead=n>1&&perfect.length?names(perfect)+" · "+n+" Spiele, "+n+" exakte Tipps und "+(5*n)+" Punkte.":!exact?"Kein Tipp traf das Ergebnis exakt.":exact===1?names(winners)+" traf als einzige Person das Ergebnis exakt.":exact+" von "+s.d.abgegeben+" Tipps trafen das Ergebnis exakt.";
+ let html=card(headline,'<p><strong>'+esc(s.match)+' · '+esc(s.score)+'</strong></p><p>'+lead+'</p><p>'+esc(s.g.datumAnzeige||s.g.datum)+' · Spiel '+n+' von '+x.total+'</p>',"hero");
+ if(best)html+=card("Kapitäne des Spiels","<p>"+winners.length+" auf Platz 1 · je "+best+" Punkte</p><p>"+names(winners)+"</p>");
+ html+=card("Trefferbilanz","<p>"+exact+" exakt · "+hits(3)+" richtige Differenz · "+hits(2)+" nur Tendenz</p><p>"+(s.d.abgegeben-s.right)+" ohne Punkte · "+s.d.nichtAbgegeben+" Nichtabgaben</p><p>"+sum(people.map(r=>r.p[i]))+" Punkte aus "+s.d.abgegeben+" Tipps</p>");
+ const valid=k=>games[k]?.teams?.length===2&&games[k].teams.every(t=>t.memberCount>0&&Number.isFinite(t.averagePoints)&&Number.isInteger(t.pointsSum))&&sum(games[k].teams.map(t=>t.pointsSum))===sum(people.map(r=>r.p[k]));
+ if(valid(i)){
+  const winner=k=>{const [a,b]=games[k].teams;return a.averagePoints===b.averagePoints?"":a.averagePoints>b.averagePoints?a.name:b.name};
+  const win=winner(i),last=i&&valid(i-1)&&winner(i-1);
+  html+=card(win&&last&&last!==win?"Crew-Revanche":"Crewduell","<p>"+(win?esc(win)+" gewinnt.":"Gleichstand.")+"</p>"+games[i].teams.map(t=>"<p>"+esc(t.name)+" · <strong>"+t.averagePoints.toFixed(2).replace(".",",")+"</strong> Punkte pro Mitglied</p>").join(""));
+ }
+ const leaders=now.filter(r=>r.pos===1),next=now.filter(r=>r.pos===leaders.length+1);
+ const changed=i&&leaders.some(r=>prev.find(p=>p.id===r.id).pos!==1);
+ html+=card(changed?"Wechsel an der Spitze":"Punktestand nach Spiel "+n,"<p>Spitze nach "+n+" von "+x.total+" Spielen · "+now[0].pts+" Punkte</p><p>"+names(leaders)+"</p>"+(next.length?"<p>Dahinter mit "+next[0].pts+" Punkten · "+names(next)+"</p>":"")+'<details><summary>Alle Punktestände</summary>'+wrNames(now,r=>"Platz "+r.pos+" · "+r.pts+" Punkte")+"</details>");
+ if(i){
+  const moves=now.map(r=>({...r,from:prev.find(p=>p.id===r.id).pos}));
+  const gain=Math.max(...moves.map(r=>r.from-r.pos));
+  if(gain>0)html+=card("Aufholjagd","<p>Größter Sprung in der Punktewertung · "+gain+" Plätze</p>"+wrNames(moves.filter(r=>r.from-r.pos===gain),r=>"von "+r.from+" auf "+r.pos));
+ }
+ html+=card(opposition?"Gegen den Strom":"So tippte die Crew","<p>"+s.right+" von "+s.d.abgegeben+" Tipps lagen in der Tendenz richtig.</p><p>"+s.votes[0]+" Heimsieg · "+s.votes[1]+" Remis · "+s.votes[2]+" Auswärtssieg</p>");
+ return '<div class="lb-highlight-grid">'+html+'</div>';
+}
+
+function detailStory(){
+ const host=$("#lb-current"),q=new URLSearchParams(location.search),id=q.get("logbuchId"),game=q.get("spiel");
+ $(".lb-archive")?.remove();
+ const entry=arr(data.logbuecher).find(e=>e.id===id&&e.abgeschlossen===true);
+ const special=[regatta,relegation].find(x=>x&&(x.specialId===id||x.entry===entry));
+ if(!special&&entry&&!["relegation","weihnachtsregatta"].includes(entry.wettbewerb)){
+   renderEntry(entry,null);return;
+ }
+ $(".lb-hero-highlights")?.remove();
+ $(".lb-hero-intro")?.remove();
+ const stories=special?.stories||[];
+ const initial=game?stories.find(s=>s.g.id===game):stories.at(-1);
+ if(!initial){host.innerHTML='<p class="lb-entry">Diese Geschichte ist nicht verfügbar. <a href="./logbuch.html">Zum Archiv</a></p>';return;}
+ const title=special===relegation?"Relegation":"Weihnachtsregatta";
+ $("#lb-hero-title").textContent=title;
+ host.innerHTML=`<section class="lb-entry wr-report"><div class="lb-archive-field" style="min-width:0;width:100%"><label for="story-game">Spiel auswählen</label><select style="width:100%;max-width:100%;min-width:0" id="story-game">${stories.map(({g,match})=>'<option value="'+esc(g.id)+'">'+esc(g.datumAnzeige||g.datum)+' · '+esc(match)+'</option>').join("")}</select></div><div id="story-report" aria-live="polite"></div></section>`;
+ const select=$("#story-game");
+ function show(s){
+   select.value=s.g.id;
+   $("#story-report").innerHTML=matchReport(s,special);
+   document.title=s.match+" | "+title;
+ }
+ show(initial);
+ select.onchange=()=>{
+   const s=stories.find(x=>x.g.id===select.value);if(!s)return;
+   show(s);q.set("spiel",s.g.id);history.replaceState(null,"","?"+q);
+ };
+}
 async function init(){
  setupHeroNavigation();
  $("#logbook-30s")?.addEventListener("error",handleCrestError,true);
@@ -894,7 +974,11 @@ async function init(){
    if(regatta?.active)currentPending={active:false};
    const regular=regatta?.final&&!regatta.active?arr(data.logbuecher).filter(e=>e!==regatta.final):null;
    renderThirtySeconds(regular?.at(-1)||latest,pending,regular);
-   wrTeaser();
+   try{relegation=prepareRegatta(view,matchdays,"relegation")}catch(err){console.warn("Relegation",err)}
+   wrTeaser(relegation?.active?relegation:regatta);
+   if($("#lb-current")&&new URLSearchParams(location.search).get("ansicht")==="geschichte"){
+     detailStory();$("#lb-status")?.remove();return;
+   }
    if($("#lb-archive-list"))archive();else renderEntry(latest,pending);
    const st=$("#lb-status"); if(st) st.remove();
  }catch(e){
