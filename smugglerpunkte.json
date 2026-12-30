@@ -24103,7 +24103,7 @@
       "teilnehmerId": "mikoog",
       "teilnehmer": "MiKoog",
       "punkte": 37,
-      "spieltagssiege": 0.54,
+      "spieltagssiege": 0.87,
       "exakt": 4,
       "differenz": 3,
       "tendenz": 4
@@ -24380,6 +24380,16 @@
     },
     {
       "platz": 29,
+      "teilnehmerId": "salas1904",
+      "teilnehmer": "Salas1904",
+      "punkte": 22,
+      "spieltagssiege": 0.56,
+      "exakt": 0,
+      "differenz": 4,
+      "tendenz": 5
+    },
+    {
+      "platz": 30,
       "teilnehmerId": "11le",
       "teilnehmer": "11LE",
       "punkte": 22,
@@ -24389,7 +24399,7 @@
       "tendenz": 3
     },
     {
-      "platz": 30,
+      "platz": 31,
       "teilnehmerId": "tribuna33",
       "teilnehmer": "TRIBUNA33",
       "punkte": 22,
@@ -24397,16 +24407,6 @@
       "exakt": 2,
       "differenz": 2,
       "tendenz": 3
-    },
-    {
-      "platz": 31,
-      "teilnehmerId": "salas1904",
-      "teilnehmer": "Salas1904",
-      "punkte": 22,
-      "spieltagssiege": 0.23,
-      "exakt": 0,
-      "differenz": 4,
-      "tendenz": 5
     },
     {
       "platz": 32,
@@ -24713,7 +24713,7 @@
       "teilnehmerId": "ximmox",
       "teilnehmer": "xIMMOx",
       "punkte": 12,
-      "spieltagssiege": 1.15,
+      "spieltagssiege": 0.48,
       "exakt": 1,
       "differenz": 1,
       "tendenz": 2

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "datenVersion": 83,
-  "aktualisiertAm": "2026-12-30T03:22:02.206Z",
+  "datenVersion": 84,
+  "aktualisiertAm": "2026-12-30T23:53:43.975Z",
   "aktiveSaison": "2026-27",
-  "quelle": "TOSMC-Admin 7.1.14 Zwischenstand",
+  "quelle": "TOSMC-Admin 7.1.15 Zwischenstand",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -13815,7 +13815,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-30T03:22:02.206Z",
+              "stand": "2026-12-30T23:53:43.975Z",
               "abgegeben": 57,
               "nichtAbgegeben": 29,
               "verborgen": 0,
@@ -13834,7 +13834,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-30T03:22:02.206Z"
+            "aktualisiertAm": "2026-12-30T23:53:43.975Z"
           },
           {
             "id": "wr-2026-27-02",
@@ -13864,7 +13864,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-30T03:22:02.206Z",
+              "stand": "2026-12-30T23:53:43.975Z",
               "abgegeben": 59,
               "nichtAbgegeben": 27,
               "verborgen": 0,
@@ -13883,7 +13883,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-30T03:22:02.206Z"
+            "aktualisiertAm": "2026-12-30T23:53:43.975Z"
           },
           {
             "id": "wr-2026-27-03",
@@ -13899,16 +13899,40 @@
             "datumAnzeige": "30.12.2026",
             "anstoss": "21:15",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 5,
+            "status": "beendet",
             "sonderwertungen": [
               "weihnachtsregatta"
             ],
             "notiz": "Smugglers Weihnachtsregatta",
             "quelleStand": "2026-07-30",
             "heimTeamId": "aston-villa",
-            "auswaertsTeamId": "fc-liverpool"
+            "auswaertsTeamId": "fc-liverpool",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-30T23:53:43.975Z",
+              "abgegeben": 61,
+              "nichtAbgegeben": 25,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 12,
+                  "prozent": 19.7
+                },
+                "2": {
+                  "anzahl": 37,
+                  "prozent": 60.7
+                },
+                "X": {
+                  "anzahl": 12,
+                  "prozent": 19.7
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-30T23:53:43.975Z"
           },
           {
             "id": "wr-2026-27-04",
@@ -1186771,7 +1186795,7 @@
         "label": "Weihnachtsregatta",
         "runde": "Smugglers Weihnachtsregatta",
         "erstelltAm": "2026-12-27T20:54:26.654Z",
-        "aktualisiertAm": "2026-12-30T03:22:02.422Z",
+        "aktualisiertAm": "2026-12-30T23:53:44.151Z",
         "spiele": [
           {
             "id": "wr-2026-27-01",
@@ -1186845,9 +1186869,9 @@
             "datumAnzeige": "30.12.2026",
             "anstoss": "21:15",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 5,
+            "status": "beendet",
             "sonderwertungen": [
               "weihnachtsregatta"
             ],
@@ -1186855,7 +1186879,7 @@
             "quelleStand": "2026-07-30",
             "heimTeamId": "aston-villa",
             "auswaertsTeamId": "fc-liverpool",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
