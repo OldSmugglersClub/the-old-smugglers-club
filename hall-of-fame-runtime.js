@@ -18,11 +18,16 @@
     for(const [id,record] of Object.entries(current?.wettbewerbe||{})){
       if(!specialIds.has(id)||record?.status!=="abgeschlossen"||record?.abschluss?.completed!==true)continue;
       const league=view?.highscore?.wettbewerbe?.[id],rows=Array.isArray(league?.overall)?league.overall:[];
-      const leaders=rows.filter(r=>Number(r?.rank)===1&&r?.name&&r?.participantId);
-      if(leaders.length!==1)continue; // Kein willkürlicher Sieger bei ungeklärtem Gleichstand.
-      const winner=leaders[0];
-      const approved=record.sieger;
-      if(approved?.freigegeben===false||approved?.bestaetigt===false||approved?.offen===true)continue;
+      const leaders=rows.filter(r=>Number(r?.rank)===1);
+  const approved=record.sieger, list=approved?.titelliste;
+  if(!leaders.length||leaders.some(r=>!r.name||!r.participantId))continue;
+  if(leaders.length>1||Array.isArray(list)){
+    if(!Array.isArray(list)||list.length!==leaders.length||new Set(list.map(x=>x?.id)).size!==list.length||
+       !list.every(x=>x?.id&&x.name&&x.punkte>0&&leaders.some(r=>r.participantId===x.id&&r.name===x.name&&r.totalPoints===x.punkte))||
+       approved.name!==list.map(x=>x.name).join(" & "))continue;
+  }
+  const winner=leaders.length===1?leaders[0]:{name:approved.name,participantId:null,totalPoints:approved.punkte};
+  if(approved?.freigegeben===false||approved?.bestaetigt===false||approved?.offen===true)continue;
       if(approved?.teilnehmerId&&approved.teilnehmerId!==winner.participantId)continue;
       if(approved?.name&&approved.name!==winner.name)continue;
       result.push({id,season,name:winner.name,participantId:winner.participantId,points:winner.totalPoints,label:record.label||league.label||id,
