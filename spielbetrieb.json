@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "datenVersion": 82,
-  "aktualisiertAm": "2026-12-27T20:55:12.680Z",
+  "datenVersion": 83,
+  "aktualisiertAm": "2026-12-30T03:22:02.206Z",
   "aktiveSaison": "2026-27",
   "quelle": "TOSMC-Admin 7.1.14 Zwischenstand",
   "regeln": {
@@ -2242,6 +2242,25 @@
         "kicktipp": {
           "importiertAm": "2026-12-27",
           "punkte": 0,
+          "position": 84,
+          "quelle": "Kicktipp-Mitgliederexport",
+          "teamId": "new-smugglers"
+        }
+      },
+      {
+        "id": "jeff99",
+        "name": "jeff99",
+        "team": "New Smugglers Team",
+        "aktiv": true,
+        "mitgliedSeit": "2026-12-29T08:56:42+00:00",
+        "sprache": "de",
+        "profil": {
+          "anzeigename": "jeff99",
+          "notiz": null
+        },
+        "kicktipp": {
+          "importiertAm": "2026-12-30",
+          "punkte": 2,
           "position": 84,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -13796,9 +13815,9 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-27T20:55:12.680Z",
+              "stand": "2026-12-30T03:22:02.206Z",
               "abgegeben": 57,
-              "nichtAbgegeben": 28,
+              "nichtAbgegeben": 29,
               "verborgen": 0,
               "tendenzen": {
                 "1": {
@@ -13815,7 +13834,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-27T20:55:12.680Z"
+            "aktualisiertAm": "2026-12-30T03:22:02.206Z"
           },
           {
             "id": "wr-2026-27-02",
@@ -13831,16 +13850,40 @@
             "datumAnzeige": "29.12.2026",
             "anstoss": "21:45",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 3,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [
               "weihnachtsregatta"
             ],
             "notiz": "Smugglers Weihnachtsregatta",
             "quelleStand": "2026-07-30",
             "heimTeamId": "benfica-lissabon",
-            "auswaertsTeamId": "sporting-lissabon"
+            "auswaertsTeamId": "sporting-lissabon",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-30T03:22:02.206Z",
+              "abgegeben": 59,
+              "nichtAbgegeben": 27,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 41,
+                  "prozent": 69.5
+                },
+                "2": {
+                  "anzahl": 8,
+                  "prozent": 13.6
+                },
+                "X": {
+                  "anzahl": 10,
+                  "prozent": 16.9
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-30T03:22:02.206Z"
           },
           {
             "id": "wr-2026-27-03",
@@ -1186728,7 +1186771,7 @@
         "label": "Weihnachtsregatta",
         "runde": "Smugglers Weihnachtsregatta",
         "erstelltAm": "2026-12-27T20:54:26.654Z",
-        "aktualisiertAm": "2026-12-27T20:55:12.896Z",
+        "aktualisiertAm": "2026-12-30T03:22:02.422Z",
         "spiele": [
           {
             "id": "wr-2026-27-01",
@@ -1186773,9 +1186816,9 @@
             "datumAnzeige": "29.12.2026",
             "anstoss": "21:45",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 3,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [
               "weihnachtsregatta"
             ],
@@ -1186783,7 +1186826,7 @@
             "quelleStand": "2026-07-30",
             "heimTeamId": "benfica-lissabon",
             "auswaertsTeamId": "sporting-lissabon",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []

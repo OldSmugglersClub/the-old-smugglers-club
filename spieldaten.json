@@ -11548,9 +11548,9 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-27T20:55:12.680Z",
+            "stand": "2026-12-30T03:22:02.206Z",
             "abgegeben": 57,
-            "nichtAbgegeben": 28,
+            "nichtAbgegeben": 29,
             "verborgen": 0,
             "tendenzen": {
               "1": {
@@ -11567,7 +11567,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-27T20:55:12.680Z"
+          "aktualisiertAm": "2026-12-30T03:22:02.206Z"
         },
         {
           "id": "wr-2026-27-02",
@@ -11583,16 +11583,40 @@
           "datumAnzeige": "29.12.2026",
           "anstoss": "21:45",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 3,
+          "auswaertstore": 1,
+          "status": "beendet",
           "sonderwertungen": [
             "weihnachtsregatta"
           ],
           "notiz": "Smugglers Weihnachtsregatta",
           "quelleStand": "2026-07-30",
           "heimTeamId": "benfica-lissabon",
-          "auswaertsTeamId": "sporting-lissabon"
+          "auswaertsTeamId": "sporting-lissabon",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-30T03:22:02.206Z",
+            "abgegeben": 59,
+            "nichtAbgegeben": 27,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 41,
+                "prozent": 69.5
+              },
+              "2": {
+                "anzahl": 8,
+                "prozent": 13.6
+              },
+              "X": {
+                "anzahl": 10,
+                "prozent": 16.9
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-30T03:22:02.206Z"
         },
         {
           "id": "wr-2026-27-03",
@@ -18105,6 +18129,6 @@
       ]
     }
   ],
-  "datenVersion": 142,
-  "aktualisiert": "2026-12-27"
+  "datenVersion": 143,
+  "aktualisiert": "2026-12-30"
 }
